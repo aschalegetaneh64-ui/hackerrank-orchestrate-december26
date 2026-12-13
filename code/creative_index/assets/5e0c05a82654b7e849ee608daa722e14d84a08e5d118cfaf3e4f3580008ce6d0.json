@@ -1,0 +1,349 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_5e0c05a82654b7e8",
+    "content_hash": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "linked_paths": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 206824,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:50+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_139",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 360,
+        "aspect_ratio": 1.0,
+        "aspect_ratio_label": "1:1",
+        "orientation": "square",
+        "duration_sec": 11.968,
+        "duration_ms": 11968,
+        "frame_rate_fps": 30.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 359,
+        "bit_rate_bps": 138251,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 206824
+      },
+      "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "asset_id": "asset_5e0c05a82654b7e8",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x360 (1:1), duration=11.968s (11968ms), fps=30.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -10.8,
+        "max_volume_db": -0.0,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "asset_id": "asset_5e0c05a82654b7e8",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-10.8 dB, max_volume=-0.0 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 96.12,
+          "stddev_luma_pct": 8.64,
+          "dominant_colors": [
+            {
+              "hex": "#F6F6F9",
+              "coverage_pct": 85.28
+            },
+            {
+              "hex": "#C3C0E7",
+              "coverage_pct": 11.65
+            },
+            {
+              "hex": "#B3BBEC",
+              "coverage_pct": 1.88
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=96.12%, stddev=8.64%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 95.09,
+          "stddev_luma_pct": 11.92,
+          "dominant_colors": [
+            {
+              "hex": "#F5F6F9",
+              "coverage_pct": 85.47
+            },
+            {
+              "hex": "#B2BAEC",
+              "coverage_pct": 7.64
+            },
+            {
+              "hex": "#AFB5C2",
+              "coverage_pct": 5.08
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=95.09%, stddev=11.92%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 94.66,
+          "stddev_luma_pct": 13.53,
+          "dominant_colors": [
+            {
+              "hex": "#F5F5F8",
+              "coverage_pct": 84.72
+            },
+            {
+              "hex": "#B8BEE7",
+              "coverage_pct": 9.59
+            },
+            {
+              "hex": "#9EA49E",
+              "coverage_pct": 4.0
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=94.66%, stddev=13.53%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.17,
+          "mean_luma_pct": 95.36,
+          "stddev_luma_pct": 15.08,
+          "dominant_colors": [
+            {
+              "hex": "#F9F9FA",
+              "coverage_pct": 86.52
+            },
+            {
+              "hex": "#B9C9BD",
+              "coverage_pct": 8.08
+            },
+            {
+              "hex": "#A0A5A0",
+              "coverage_pct": 3.05
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.170s (mean_luma=95.36%, stddev=15.08%).",
+        "timestamp_ms": 2170,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.259,
+          "mean_luma_pct": 92.93,
+          "stddev_luma_pct": 13.02,
+          "dominant_colors": [
+            {
+              "hex": "#F0F0F5",
+              "coverage_pct": 80.2
+            },
+            {
+              "hex": "#C2C1E7",
+              "coverage_pct": 12.13
+            },
+            {
+              "hex": "#9DA69E",
+              "coverage_pct": 5.1
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.259s (mean_luma=92.93%, stddev=13.02%).",
+        "timestamp_ms": 3259,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 5.984,
+          "mean_luma_pct": 92.79,
+          "stddev_luma_pct": 13.3,
+          "dominant_colors": [
+            {
+              "hex": "#EFF0F4",
+              "coverage_pct": 80.74
+            },
+            {
+              "hex": "#C5BFEB",
+              "coverage_pct": 10.18
+            },
+            {
+              "hex": "#9EA2A0",
+              "coverage_pct": 5.83
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 5.984s (mean_luma=92.79%, stddev=13.3%).",
+        "timestamp_ms": 5984,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 0,
+        "cuts_per_10_seconds": 0.0,
+        "has_first_second_transition": false,
+        "pacing_profile": "steady_or_single_shot"
+      },
+      "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "asset_id": "asset_5e0c05a82654b7e8",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 0 scene transitions across 11.968s (0.0 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "asset_id": "asset_5e0c05a82654b7e8",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-10.8 dB, max=-0.0 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "asset_id": "asset_5e0c05a82654b7e8",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "asset_id": "asset_5e0c05a82654b7e8",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-10.8 dB, max=-0.0 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

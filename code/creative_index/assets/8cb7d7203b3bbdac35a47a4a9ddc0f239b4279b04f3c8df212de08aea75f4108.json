@@ -1,0 +1,412 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_8cb7d7203b3bbdac",
+    "content_hash": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "linked_paths": [
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 509367,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:16+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_124",
+      "ad_126"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 450,
+        "aspect_ratio": 0.8,
+        "aspect_ratio_label": "4:5",
+        "orientation": "portrait",
+        "duration_sec": 13.142,
+        "duration_ms": 13142,
+        "frame_rate_fps": 30.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 392,
+        "bit_rate_bps": 310069,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 509367
+      },
+      "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "asset_id": "asset_8cb7d7203b3bbdac",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x450 (4:5), duration=13.142s (13142ms), fps=30.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -18.6,
+        "max_volume_db": -5.5,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "asset_id": "asset_8cb7d7203b3bbdac",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-18.6 dB, max_volume=-5.5 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 1.7
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=1.700s.",
+        "timestamp_ms": 1700,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.433
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.433s.",
+        "timestamp_ms": 3433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.533
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.533s.",
+        "timestamp_ms": 5533,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.7
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.700s.",
+        "timestamp_ms": 7700,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.467
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.467s.",
+        "timestamp_ms": 9467,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 48.02,
+          "stddev_luma_pct": 22.35,
+          "dominant_colors": [
+            {
+              "hex": "#6B95BF",
+              "coverage_pct": 26.61
+            },
+            {
+              "hex": "#A1B9D0",
+              "coverage_pct": 26.39
+            },
+            {
+              "hex": "#17365B",
+              "coverage_pct": 26.2
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=48.02%, stddev=22.35%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 48.61,
+          "stddev_luma_pct": 22.28,
+          "dominant_colors": [
+            {
+              "hex": "#A2B9D1",
+              "coverage_pct": 27.51
+            },
+            {
+              "hex": "#17375D",
+              "coverage_pct": 26.0
+            },
+            {
+              "hex": "#6B96BF",
+              "coverage_pct": 25.83
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=48.61%, stddev=22.28%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.85,
+          "mean_luma_pct": 48.93,
+          "stddev_luma_pct": 22.25,
+          "dominant_colors": [
+            {
+              "hex": "#A2B9D1",
+              "coverage_pct": 28.32
+            },
+            {
+              "hex": "#18375D",
+              "coverage_pct": 25.49
+            },
+            {
+              "hex": "#6B95BF",
+              "coverage_pct": 25.29
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.850s (mean_luma=48.93%, stddev=22.25%).",
+        "timestamp_ms": 850,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.7,
+          "mean_luma_pct": 40.87,
+          "stddev_luma_pct": 21.11,
+          "dominant_colors": [
+            {
+              "hex": "#3D3C44",
+              "coverage_pct": 42.21
+            },
+            {
+              "hex": "#4E76A4",
+              "coverage_pct": 28.86
+            },
+            {
+              "hex": "#C5B4B2",
+              "coverage_pct": 13.38
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.700s (mean_luma=40.87%, stddev=21.11%).",
+        "timestamp_ms": 1700,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.433,
+          "mean_luma_pct": 49.83,
+          "stddev_luma_pct": 19.69,
+          "dominant_colors": [
+            {
+              "hex": "#394563",
+              "coverage_pct": 33.47
+            },
+            {
+              "hex": "#98B8D8",
+              "coverage_pct": 28.42
+            },
+            {
+              "hex": "#718EB2",
+              "coverage_pct": 19.97
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.433s (mean_luma=49.83%, stddev=19.69%).",
+        "timestamp_ms": 3433,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 5.533,
+          "mean_luma_pct": 44.44,
+          "stddev_luma_pct": 19.81,
+          "dominant_colors": [
+            {
+              "hex": "#353C55",
+              "coverage_pct": 32.74
+            },
+            {
+              "hex": "#6A95C1",
+              "coverage_pct": 18.19
+            },
+            {
+              "hex": "#3D6697",
+              "coverage_pct": 17.9
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 5.533s (mean_luma=44.44%, stddev=19.81%).",
+        "timestamp_ms": 5533,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 5,
+        "cuts_per_10_seconds": 3.8,
+        "has_first_second_transition": false,
+        "pacing_profile": "moderate_cut"
+      },
+      "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "asset_id": "asset_8cb7d7203b3bbdac",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 5 scene transitions across 13.142s (3.8 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "asset_id": "asset_8cb7d7203b3bbdac",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-18.6 dB, max=-5.5 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "asset_id": "asset_8cb7d7203b3bbdac",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "asset_id": "asset_8cb7d7203b3bbdac",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-18.6 dB, max=-5.5 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

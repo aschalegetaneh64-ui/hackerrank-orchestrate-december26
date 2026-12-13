@@ -1,0 +1,248 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_d871dc58520cee09",
+    "content_hash": "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68",
+    "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "linked_paths": [
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg"
+    ],
+    "media_type": "image",
+    "format": "JPEG",
+    "mime_type": "image/jpeg",
+    "file_size_bytes": 77587,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:00+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_122"
+    ],
+    "shared_by_multiple_ads": false,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "dimensions": {
+      "value": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait"
+      },
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "Decoded pixel geometry 1080x1920 (9:16, portrait).",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "format_and_size": {
+      "value": {
+        "format": "JPEG",
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 77587,
+        "colorspace": "sRGB",
+        "bit_depth": 8,
+        "jpeg_quality_estimate": 94
+      },
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "File format=JPEG, size=77587 bytes, colorspace=sRGB, depth=8-bit.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "luminance_and_contrast": {
+      "value": {
+        "mean_luma_pct": 52.17,
+        "stddev_luma_pct": 28.39
+      },
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "Global pixel mean luminance=52.17%, stddev=28.39%.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "dominant_colors": {
+      "value": [
+        {
+          "hex": "#312F3A",
+          "coverage_pct": 34.69
+        },
+        {
+          "hex": "#BAC9D3",
+          "coverage_pct": 34.18
+        },
+        {
+          "hex": "#B39175",
+          "coverage_pct": 12.84
+        },
+        {
+          "hex": "#BFC3C5",
+          "coverage_pct": 9.3
+        },
+        {
+          "hex": "#A36755",
+          "coverage_pct": 8.98
+        }
+      ],
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_convert_histogram",
+      "evidence": "Top 5 quantized palette clusters from 64x64 downsample.",
+      "timestamp_ms": null,
+      "confidence": 0.95,
+      "observation_type": "directly_observed"
+    },
+    "embedded_metadata_text": {
+      "value": "Lavc62.11.103",
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "EXIF/comment metadata tags extracted from image container.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "visible_objects": {
+      "value": [],
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform semantic object recognition.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend (GEMINI_API_KEY) or human review; empty list means not_detected, NOT confirmed_absent."
+    },
+    "visible_people": {
+      "value": [],
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform human/face detection.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review; not_detected != confirmed_absent."
+    },
+    "visible_products": {
+      "value": [],
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform product identification.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review; not_detected != confirmed_absent."
+    },
+    "visible_setting": {
+      "value": null,
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not classify scene/setting.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review."
+    }
+  },
+  "interpretations": {
+    "composition_and_layout": {
+      "value": {
+        "orientation": "portrait",
+        "aspect_ratio_label": "9:16",
+        "contrast_profile": "high_contrast",
+        "tone_profile": "midtone"
+      },
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "local_pixel_statistics_heuristic",
+      "evidence": "Inferred from orientation=portrait, mean_luma=52.17%, stddev=28.39%.",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Reflects global luminance/geometry only; semantic layout (text hierarchy, focal subject) requires multimodal vision."
+    },
+    "cropping_or_obscured_concern": {
+      "value": {
+        "concern_flagged": false,
+        "severity": "none_detected_by_pixel_heuristic",
+        "border_edge_activity_pct": 1.69,
+        "interior_edge_activity_pct": 6.57,
+        "border_to_interior_ratio": 0.256,
+        "basis": "Outer 3px border mean gradient=1.69% vs interior=6.57% (ratio=0.26)."
+      },
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_border_activity_heuristic",
+      "evidence": "Outer 3px border mean gradient=1.69% vs interior=6.57% (ratio=0.26).",
+      "timestamp_ms": null,
+      "confidence": 0.45,
+      "observation_type": "inferred",
+      "uncertainty_note": "Pixel-border activity heuristic only; cannot confirm whether text, faces, or logos are clipped without multimodal vision or human review."
+    },
+    "multi_panel_or_carousel_composition": {
+      "value": {
+        "multi_panel_suspected": false,
+        "axis": null,
+        "seam_contrast_ratio": 1.643,
+        "basis": "Center vertical seam ratio=0.70, horizontal seam ratio=1.64 (threshold >= 3.2 with seam delta >= 0.12)."
+      },
+      "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "asset_id": "asset_d871dc58520cee09",
+      "inspection_method": "imagemagick_seam_split_heuristic",
+      "evidence": "Center vertical seam ratio=0.70, horizontal seam ratio=1.64 (threshold >= 3.2 with seam delta >= 0.12).",
+      "timestamp_ms": null,
+      "confidence": 0.45,
+      "observation_type": "inferred",
+      "uncertainty_note": "Internal split-panel heuristic based on center-axis seam energy; multi-card carousel membership is tracked separately in ad_relationships."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "asset_id": "asset_d871dc58520cee09",
+    "confidence": 0.0,
+    "uncertainty_note": "No OCR engine (tesseract) or multimodal vision key (GEMINI_API_KEY) is active in this runtime. Visible on-screen text was NOT inspected; detection_status='not_detected' must NOT be treated as confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "asset_id": "asset_d871dc58520cee09",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual logo and product identification requires a multimodal vision backend or human review; brand metadata in ads.sqlite is not treated as visual proof."
+  },
+  "unresolved_observations": [
+    {
+      "category": "ocr_uninspected_offline",
+      "description": "In-image text wording could not be extracted because neither OCR nor GEMINI_API_KEY is available.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "semantic_vision_uninspected_offline",
+      "description": "Visible objects, people, products, logos, settings, and semantic cropping could not be verified visually.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

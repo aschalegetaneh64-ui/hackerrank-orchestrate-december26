@@ -1,0 +1,630 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_0bb5980ebb8ecd6a",
+    "content_hash": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+    "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "linked_paths": [
+      "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 1734667,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:40+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_32",
+      "ad_35"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 640,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait",
+        "duration_sec": 49.634,
+        "duration_ms": 49634,
+        "frame_rate_fps": 30.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 1489,
+        "bit_rate_bps": 279593,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 1734667
+      },
+      "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "asset_id": "asset_0bb5980ebb8ecd6a",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x640 (9:16), duration=49.634s (49634ms), fps=30.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 44100,
+        "mean_volume_db": -15.2,
+        "max_volume_db": -0.0,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "asset_id": "asset_0bb5980ebb8ecd6a",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-15.2 dB, max_volume=-0.0 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 2.067
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=2.067s.",
+        "timestamp_ms": 2067,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 2.9
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=2.900s.",
+        "timestamp_ms": 2900,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.367
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.367s.",
+        "timestamp_ms": 5367,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.333
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.333s.",
+        "timestamp_ms": 7333,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.067
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.067s.",
+        "timestamp_ms": 9067,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 11.133
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=11.133s.",
+        "timestamp_ms": 11133,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.967
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.967s.",
+        "timestamp_ms": 12967,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 15.167
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=15.167s.",
+        "timestamp_ms": 15167,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 17.467
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=17.467s.",
+        "timestamp_ms": 17467,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 20.1
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=20.100s.",
+        "timestamp_ms": 20100,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 22.433
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=22.433s.",
+        "timestamp_ms": 22433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 26.933
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=26.933s.",
+        "timestamp_ms": 26933,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 28.167
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=28.167s.",
+        "timestamp_ms": 28167,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 30.167
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=30.167s.",
+        "timestamp_ms": 30167,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 31.867
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=31.867s.",
+        "timestamp_ms": 31867,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 33.833
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=33.833s.",
+        "timestamp_ms": 33833,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 35.8
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=35.800s.",
+        "timestamp_ms": 35800,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 37.267
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=37.267s.",
+        "timestamp_ms": 37267,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 38.0
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=38.000s.",
+        "timestamp_ms": 38000,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 41.4
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=41.400s.",
+        "timestamp_ms": 41400,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 41.433
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=41.433s.",
+        "timestamp_ms": 41433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 43.433
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=43.433s.",
+        "timestamp_ms": 43433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 45.3
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=45.300s.",
+        "timestamp_ms": 45300,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 0.38,
+          "stddev_luma_pct": 0.06,
+          "dominant_colors": [
+            {
+              "hex": "#010101",
+              "coverage_pct": 100.0
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=0.38%, stddev=0.06%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 8.28,
+          "stddev_luma_pct": 2.33,
+          "dominant_colors": [
+            {
+              "hex": "#161316",
+              "coverage_pct": 100.0
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=8.28%, stddev=2.33%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 27.34,
+          "stddev_luma_pct": 8.67,
+          "dominant_colors": [
+            {
+              "hex": "#504E51",
+              "coverage_pct": 80.54
+            },
+            {
+              "hex": "#250E15",
+              "coverage_pct": 14.18
+            },
+            {
+              "hex": "#452C35",
+              "coverage_pct": 4.27
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=27.34%, stddev=8.67%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.067,
+          "mean_luma_pct": 54.12,
+          "stddev_luma_pct": 34.85,
+          "dominant_colors": [
+            {
+              "hex": "#F4F2F5",
+              "coverage_pct": 38.67
+            },
+            {
+              "hex": "#8F3040",
+              "coverage_pct": 28.74
+            },
+            {
+              "hex": "#621C29",
+              "coverage_pct": 28.61
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.067s (mean_luma=54.12%, stddev=34.85%).",
+        "timestamp_ms": 2067,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.9,
+          "mean_luma_pct": 73.37,
+          "stddev_luma_pct": 35.01,
+          "dominant_colors": [
+            {
+              "hex": "#F4F2F5",
+              "coverage_pct": 69.04
+            },
+            {
+              "hex": "#5B1726",
+              "coverage_pct": 14.11
+            },
+            {
+              "hex": "#3B1D25",
+              "coverage_pct": 10.52
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.900s (mean_luma=73.37%, stddev=35.01%).",
+        "timestamp_ms": 2900,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.717,
+          "mean_luma_pct": 73.74,
+          "stddev_luma_pct": 34.72,
+          "dominant_colors": [
+            {
+              "hex": "#F4F2F5",
+              "coverage_pct": 68.99
+            },
+            {
+              "hex": "#5C1523",
+              "coverage_pct": 14.72
+            },
+            {
+              "hex": "#35171D",
+              "coverage_pct": 8.25
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.717s (mean_luma=73.74%, stddev=34.72%).",
+        "timestamp_ms": 3717,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 23,
+        "cuts_per_10_seconds": 4.63,
+        "has_first_second_transition": false,
+        "pacing_profile": "fast_cut"
+      },
+      "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "asset_id": "asset_0bb5980ebb8ecd6a",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 23 scene transitions across 49.634s (4.63 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "asset_id": "asset_0bb5980ebb8ecd6a",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-15.2 dB, max=-0.0 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "asset_id": "asset_0bb5980ebb8ecd6a",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "asset_id": "asset_0bb5980ebb8ecd6a",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-15.2 dB, max=-0.0 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

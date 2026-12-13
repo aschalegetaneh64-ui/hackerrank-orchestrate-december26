@@ -1,0 +1,478 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_7b7320fd2f14dcc7",
+    "content_hash": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "linked_paths": [
+      "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 371425,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:35:37+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_156",
+      "ad_41",
+      "ad_43"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 450,
+        "aspect_ratio": 0.8,
+        "aspect_ratio_label": "4:5",
+        "orientation": "portrait",
+        "duration_sec": 15.019,
+        "duration_ms": 15019,
+        "frame_rate_fps": 23.976,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 360,
+        "bit_rate_bps": 197842,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 371425
+      },
+      "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "asset_id": "asset_7b7320fd2f14dcc7",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x450 (4:5), duration=15.019s (15019ms), fps=23.976, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -27.1,
+        "max_volume_db": -9.9,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "asset_id": "asset_7b7320fd2f14dcc7",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-27.1 dB, max_volume=-9.9 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 1.293
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=1.293s.",
+        "timestamp_ms": 1293,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.462
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.462s.",
+        "timestamp_ms": 3462,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 4.963
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=4.963s.",
+        "timestamp_ms": 4963,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 6.757
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=6.757s.",
+        "timestamp_ms": 6757,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.883
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.883s.",
+        "timestamp_ms": 7883,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 8.634
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=8.634s.",
+        "timestamp_ms": 8634,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.843
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.843s.",
+        "timestamp_ms": 9843,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 10.969
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=10.969s.",
+        "timestamp_ms": 10969,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.262
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.262s.",
+        "timestamp_ms": 12262,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 14.264
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=14.264s.",
+        "timestamp_ms": 14264,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 25.38,
+          "stddev_luma_pct": 18.38,
+          "dominant_colors": [
+            {
+              "hex": "#1D1E1E",
+              "coverage_pct": 30.91
+            },
+            {
+              "hex": "#40383B",
+              "coverage_pct": 27.86
+            },
+            {
+              "hex": "#61564E",
+              "coverage_pct": 26.29
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=25.38%, stddev=18.38%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 25.1,
+          "stddev_luma_pct": 18.52,
+          "dominant_colors": [
+            {
+              "hex": "#1D1D1D",
+              "coverage_pct": 32.42
+            },
+            {
+              "hex": "#61564E",
+              "coverage_pct": 26.34
+            },
+            {
+              "hex": "#3E383B",
+              "coverage_pct": 26.27
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=25.1%, stddev=18.52%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 25.12,
+          "stddev_luma_pct": 18.62,
+          "dominant_colors": [
+            {
+              "hex": "#1D1D1D",
+              "coverage_pct": 32.81
+            },
+            {
+              "hex": "#61564E",
+              "coverage_pct": 26.34
+            },
+            {
+              "hex": "#3E383B",
+              "coverage_pct": 26.07
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=25.12%, stddev=18.62%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.293,
+          "mean_luma_pct": 21.48,
+          "stddev_luma_pct": 17.03,
+          "dominant_colors": [
+            {
+              "hex": "#1D1E1F",
+              "coverage_pct": 51.22
+            },
+            {
+              "hex": "#5E5750",
+              "coverage_pct": 18.77
+            },
+            {
+              "hex": "#513C31",
+              "coverage_pct": 18.07
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.293s (mean_luma=21.48%, stddev=17.03%).",
+        "timestamp_ms": 1293,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.731,
+          "mean_luma_pct": 21.07,
+          "stddev_luma_pct": 16.4,
+          "dominant_colors": [
+            {
+              "hex": "#1E1F20",
+              "coverage_pct": 53.2
+            },
+            {
+              "hex": "#5D5750",
+              "coverage_pct": 18.9
+            },
+            {
+              "hex": "#513C30",
+              "coverage_pct": 17.02
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.731s (mean_luma=21.07%, stddev=16.4%).",
+        "timestamp_ms": 1731,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.462,
+          "mean_luma_pct": 23.02,
+          "stddev_luma_pct": 15.19,
+          "dominant_colors": [
+            {
+              "hex": "#1E1D1D",
+              "coverage_pct": 33.96
+            },
+            {
+              "hex": "#5F544D",
+              "coverage_pct": 26.56
+            },
+            {
+              "hex": "#3C3A41",
+              "coverage_pct": 15.97
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.462s (mean_luma=23.02%, stddev=15.19%).",
+        "timestamp_ms": 3462,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 10,
+        "cuts_per_10_seconds": 6.66,
+        "has_first_second_transition": false,
+        "pacing_profile": "fast_cut"
+      },
+      "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "asset_id": "asset_7b7320fd2f14dcc7",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 10 scene transitions across 15.019s (6.66 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "asset_id": "asset_7b7320fd2f14dcc7",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-27.1 dB, max=-9.9 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_id": "asset_7b7320fd2f14dcc7",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_id": "asset_7b7320fd2f14dcc7",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-27.1 dB, max=-9.9 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

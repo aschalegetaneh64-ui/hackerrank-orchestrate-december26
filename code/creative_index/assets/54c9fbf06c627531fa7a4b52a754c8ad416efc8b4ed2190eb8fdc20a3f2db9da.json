@@ -1,0 +1,492 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_54c9fbf06c627531",
+    "content_hash": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "linked_paths": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 397702,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:35:40+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_194",
+      "ad_195",
+      "ad_42",
+      "ad_45"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 450,
+        "aspect_ratio": 0.8,
+        "aspect_ratio_label": "4:5",
+        "orientation": "portrait",
+        "duration_sec": 15.019,
+        "duration_ms": 15019,
+        "frame_rate_fps": 23.976,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 360,
+        "bit_rate_bps": 211839,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 397702
+      },
+      "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "asset_id": "asset_54c9fbf06c627531",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x450 (4:5), duration=15.019s (15019ms), fps=23.976, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -27.9,
+        "max_volume_db": -10.2,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "asset_id": "asset_54c9fbf06c627531",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-27.9 dB, max_volume=-10.2 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 1.835
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=1.835s.",
+        "timestamp_ms": 1835,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.003
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.003s.",
+        "timestamp_ms": 3003,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.629
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.629s.",
+        "timestamp_ms": 3629,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 4.254
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=4.254s.",
+        "timestamp_ms": 4254,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.214
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.214s.",
+        "timestamp_ms": 5214,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 6.59
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=6.590s.",
+        "timestamp_ms": 6590,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.799
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.799s.",
+        "timestamp_ms": 7799,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.051
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.051s.",
+        "timestamp_ms": 9051,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 11.345
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=11.345s.",
+        "timestamp_ms": 11345,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.512
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.512s.",
+        "timestamp_ms": 12512,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 14.181
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=14.181s.",
+        "timestamp_ms": 14181,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 25.57,
+          "stddev_luma_pct": 18.03,
+          "dominant_colors": [
+            {
+              "hex": "#1C1A1E",
+              "coverage_pct": 29.54
+            },
+            {
+              "hex": "#5C5754",
+              "coverage_pct": 23.49
+            },
+            {
+              "hex": "#493631",
+              "coverage_pct": 22.09
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=25.57%, stddev=18.03%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 25.57,
+          "stddev_luma_pct": 17.97,
+          "dominant_colors": [
+            {
+              "hex": "#1C1A1E",
+              "coverage_pct": 29.57
+            },
+            {
+              "hex": "#5C5754",
+              "coverage_pct": 23.24
+            },
+            {
+              "hex": "#493631",
+              "coverage_pct": 22.27
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=25.57%, stddev=17.97%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.833,
+          "mean_luma_pct": 25.68,
+          "stddev_luma_pct": 18.02,
+          "dominant_colors": [
+            {
+              "hex": "#1C1A1E",
+              "coverage_pct": 29.3
+            },
+            {
+              "hex": "#5C5754",
+              "coverage_pct": 23.95
+            },
+            {
+              "hex": "#493631",
+              "coverage_pct": 22.02
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.833s (mean_luma=25.68%, stddev=18.02%).",
+        "timestamp_ms": 833,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.835,
+          "mean_luma_pct": 26.31,
+          "stddev_luma_pct": 13.18,
+          "dominant_colors": [
+            {
+              "hex": "#5B574E",
+              "coverage_pct": 34.23
+            },
+            {
+              "hex": "#242121",
+              "coverage_pct": 26.15
+            },
+            {
+              "hex": "#47423D",
+              "coverage_pct": 23.8
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.835s (mean_luma=26.31%, stddev=13.18%).",
+        "timestamp_ms": 1835,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.683,
+          "mean_luma_pct": 26.97,
+          "stddev_luma_pct": 13.18,
+          "dominant_colors": [
+            {
+              "hex": "#5B564E",
+              "coverage_pct": 31.01
+            },
+            {
+              "hex": "#262323",
+              "coverage_pct": 25.0
+            },
+            {
+              "hex": "#45413D",
+              "coverage_pct": 23.32
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.683s (mean_luma=26.97%, stddev=13.18%).",
+        "timestamp_ms": 2683,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.003,
+          "mean_luma_pct": 24.9,
+          "stddev_luma_pct": 16.85,
+          "dominant_colors": [
+            {
+              "hex": "#1A181B",
+              "coverage_pct": 41.58
+            },
+            {
+              "hex": "#625852",
+              "coverage_pct": 24.29
+            },
+            {
+              "hex": "#533F37",
+              "coverage_pct": 15.97
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "asset_id": "asset_54c9fbf06c627531",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.003s (mean_luma=24.9%, stddev=16.85%).",
+        "timestamp_ms": 3003,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 11,
+        "cuts_per_10_seconds": 7.32,
+        "has_first_second_transition": false,
+        "pacing_profile": "fast_cut"
+      },
+      "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "asset_id": "asset_54c9fbf06c627531",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 11 scene transitions across 15.019s (7.32 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "asset_id": "asset_54c9fbf06c627531",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-27.9 dB, max=-10.2 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_id": "asset_54c9fbf06c627531",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_id": "asset_54c9fbf06c627531",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-27.9 dB, max=-10.2 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

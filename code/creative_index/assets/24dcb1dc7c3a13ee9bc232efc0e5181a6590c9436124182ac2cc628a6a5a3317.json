@@ -1,0 +1,490 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_24dcb1dc7c3a13ee",
+    "content_hash": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "linked_paths": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 953376,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:09+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_51",
+      "ad_53"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 640,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait",
+        "duration_sec": 30.016,
+        "duration_ms": 30016,
+        "frame_rate_fps": 25.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 750,
+        "bit_rate_bps": 254098,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 953376
+      },
+      "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "asset_id": "asset_24dcb1dc7c3a13ee",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x640 (9:16), duration=30.016s (30016ms), fps=25.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -22.9,
+        "max_volume_db": -8.2,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "asset_id": "asset_24dcb1dc7c3a13ee",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-22.9 dB, max_volume=-8.2 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.8
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.800s.",
+        "timestamp_ms": 7800,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.2
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.200s.",
+        "timestamp_ms": 9200,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 10.2
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=10.200s.",
+        "timestamp_ms": 10200,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.32
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.320s.",
+        "timestamp_ms": 13320,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 14.76
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=14.760s.",
+        "timestamp_ms": 14760,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 16.32
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=16.320s.",
+        "timestamp_ms": 16320,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 18.32
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=18.320s.",
+        "timestamp_ms": 18320,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 21.32
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=21.320s.",
+        "timestamp_ms": 21320,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 23.64
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=23.640s.",
+        "timestamp_ms": 23640,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 25.84
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=25.840s.",
+        "timestamp_ms": 25840,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 27.28
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=27.280s.",
+        "timestamp_ms": 27280,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 47.86,
+          "stddev_luma_pct": 21.96,
+          "dominant_colors": [
+            {
+              "hex": "#A50B1B",
+              "coverage_pct": 36.28
+            },
+            {
+              "hex": "#CFACA3",
+              "coverage_pct": 25.46
+            },
+            {
+              "hex": "#907371",
+              "coverage_pct": 17.16
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=47.86%, stddev=21.96%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 47.93,
+          "stddev_luma_pct": 22.03,
+          "dominant_colors": [
+            {
+              "hex": "#A50B1B",
+              "coverage_pct": 36.25
+            },
+            {
+              "hex": "#D0ACA4",
+              "coverage_pct": 25.83
+            },
+            {
+              "hex": "#917474",
+              "coverage_pct": 16.09
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=47.93%, stddev=22.03%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 47.74,
+          "stddev_luma_pct": 22.19,
+          "dominant_colors": [
+            {
+              "hex": "#A50B1B",
+              "coverage_pct": 36.33
+            },
+            {
+              "hex": "#D1ADA4",
+              "coverage_pct": 24.73
+            },
+            {
+              "hex": "#907272",
+              "coverage_pct": 16.31
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=47.74%, stddev=22.19%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.54,
+          "mean_luma_pct": 47.34,
+          "stddev_luma_pct": 22.42,
+          "dominant_colors": [
+            {
+              "hex": "#A40B1B",
+              "coverage_pct": 36.21
+            },
+            {
+              "hex": "#D2ADA3",
+              "coverage_pct": 23.32
+            },
+            {
+              "hex": "#8C6E6E",
+              "coverage_pct": 16.6
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.540s (mean_luma=47.34%, stddev=22.42%).",
+        "timestamp_ms": 1540,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 4.1,
+          "mean_luma_pct": 45.21,
+          "stddev_luma_pct": 23.28,
+          "dominant_colors": [
+            {
+              "hex": "#A40B1B",
+              "coverage_pct": 34.67
+            },
+            {
+              "hex": "#D1B0AC",
+              "coverage_pct": 25.73
+            },
+            {
+              "hex": "#9E6253",
+              "coverage_pct": 13.57
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 4.100s (mean_luma=45.21%, stddev=23.28%).",
+        "timestamp_ms": 4100,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 7.8,
+          "mean_luma_pct": 45.44,
+          "stddev_luma_pct": 22.4,
+          "dominant_colors": [
+            {
+              "hex": "#A40B1B",
+              "coverage_pct": 36.13
+            },
+            {
+              "hex": "#D4B1AD",
+              "coverage_pct": 27.1
+            },
+            {
+              "hex": "#8C6556",
+              "coverage_pct": 20.07
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 7.800s (mean_luma=45.44%, stddev=22.4%).",
+        "timestamp_ms": 7800,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 11,
+        "cuts_per_10_seconds": 3.66,
+        "has_first_second_transition": false,
+        "pacing_profile": "moderate_cut"
+      },
+      "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "asset_id": "asset_24dcb1dc7c3a13ee",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 11 scene transitions across 30.016s (3.66 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "asset_id": "asset_24dcb1dc7c3a13ee",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-22.9 dB, max=-8.2 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "asset_id": "asset_24dcb1dc7c3a13ee",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "asset_id": "asset_24dcb1dc7c3a13ee",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-22.9 dB, max=-8.2 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

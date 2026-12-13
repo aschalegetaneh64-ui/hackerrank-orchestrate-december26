@@ -1,0 +1,5417 @@
+[
+  {
+    "ad_id": "ad_01",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "content_hash": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+        "asset_id": "asset_18910fcb79c79eca",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_02",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "content_hash": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+        "asset_id": "asset_18910fcb79c79eca",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_03",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "content_hash": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+        "asset_id": "asset_a925d723be15e7ba",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_04",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "content_hash": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+        "asset_id": "asset_a925d723be15e7ba",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_05",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "content_hash": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+        "asset_id": "asset_555558fb98409d13",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_06",
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "content_hash": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+        "asset_id": "asset_9cbb12cb2f6e639f",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_07",
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "content_hash": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2",
+        "asset_id": "asset_878f16afcef82c3d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_08",
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "content_hash": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+        "asset_id": "asset_9cbb12cb2f6e639f",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_09",
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "content_hash": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+        "asset_id": "asset_ed212e2f50c41f0e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_10",
+    "campaign_id": "campaign_02",
+    "brand": "Best Buy",
+    "ad_source": "peer",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "content_hash": "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91",
+        "asset_id": "asset_10b79cc11851e393",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_100",
+    "campaign_id": "campaign_21",
+    "brand": "PUMA",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "content_hash": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+        "asset_id": "asset_c926cfa439764c59",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_101",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "content_hash": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+        "asset_id": "asset_bc48b62056e162a1",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_102",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed",
+      "instagram_reels",
+      "mixed_retail_placements"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "content_hash": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+        "asset_id": "asset_951577ec4a09c808",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_103",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": true,
+    "media_count": 3,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "content_hash": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+        "asset_id": "asset_951577ec4a09c808",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 1,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "content_hash": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+        "asset_id": "asset_bc48b62056e162a1",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 2,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "content_hash": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+        "asset_id": "asset_d62dd3a0d7a83e5c",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_104",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": true,
+    "media_count": 3,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "content_hash": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+        "asset_id": "asset_951577ec4a09c808",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 1,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "content_hash": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+        "asset_id": "asset_bc48b62056e162a1",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 2,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "content_hash": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+        "asset_id": "asset_d62dd3a0d7a83e5c",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_105",
+    "campaign_id": "campaign_22",
+    "brand": "Gong cha Vietnam",
+    "ad_source": "peer",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "content_hash": "c2fac568b18be67d284b1f300305940ec01b44f6c8aca29526007bf164430411",
+        "asset_id": "asset_c2fac568b18be67d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_106",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": true,
+    "media_count": 3,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+        "content_hash": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+        "asset_id": "asset_951577ec4a09c808",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 1,
+        "relative_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+        "content_hash": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+        "asset_id": "asset_bc48b62056e162a1",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 2,
+        "relative_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "content_hash": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+        "asset_id": "asset_d62dd3a0d7a83e5c",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_107",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "content_hash": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+        "asset_id": "asset_9ca1992e45a04204",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_108",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "content_hash": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+        "asset_id": "asset_4d89c7306b0ab1fc",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_109",
+    "campaign_id": "campaign_23",
+    "brand": "Square",
+    "ad_source": "peer",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "content_hash": "0c838cfe50bb1b91dac4d6ae4e04742eea47e40449b3be613cec1e03a90a22b6",
+        "asset_id": "asset_0c838cfe50bb1b91",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_11",
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "content_hash": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+        "asset_id": "asset_a2df500572ea8c0c",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_110",
+    "campaign_id": "campaign_23",
+    "brand": "Square",
+    "ad_source": "peer",
+    "cta": "See details",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "content_hash": "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc",
+        "asset_id": "asset_5ce51d7044dae709",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_111",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "content_hash": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+        "asset_id": "asset_9ca1992e45a04204",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_112",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "content_hash": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+        "asset_id": "asset_4d89c7306b0ab1fc",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_113",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_114",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_115",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "content_hash": "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2",
+        "asset_id": "asset_4d4ffa953653f0c3",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_116",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_117",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "content_hash": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+        "asset_id": "asset_4b736c58689f025c",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_118",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "content_hash": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+        "asset_id": "asset_091501a2a5173d72",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_119",
+    "campaign_id": "campaign_25",
+    "brand": "Anker soundcore",
+    "ad_source": "peer",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "content_hash": "97fc0040e019dde6053f5809e248de1be5fc3563eb7cf8f606527a2af0b54449",
+        "asset_id": "asset_97fc0040e019dde6",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_12",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_120",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "content_hash": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+        "asset_id": "asset_091501a2a5173d72",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_121",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "content_hash": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+        "asset_id": "asset_4b736c58689f025c",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_122",
+    "campaign_id": "campaign_25",
+    "brand": "Anker soundcore",
+    "ad_source": "peer",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "content_hash": "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68",
+        "asset_id": "asset_d871dc58520cee09",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_123",
+    "campaign_id": "campaign_26",
+    "brand": "Bose",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "content_hash": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+        "asset_id": "asset_f0a4bc247d0af219",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_124",
+    "campaign_id": "campaign_26",
+    "brand": "Bose",
+    "ad_source": "campaign",
+    "cta": "Check availability",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "content_hash": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_125",
+    "campaign_id": "campaign_26",
+    "brand": "Bose",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "content_hash": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+        "asset_id": "asset_f0a4bc247d0af219",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_126",
+    "campaign_id": "campaign_26",
+    "brand": "Bose",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "content_hash": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+        "asset_id": "asset_8cb7d7203b3bbdac",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_127",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "content_hash": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+        "asset_id": "asset_116610e31f2f5d22",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_128",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "content_hash": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+        "asset_id": "asset_c73eeb90b9393cac",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_129",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "content_hash": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+        "asset_id": "asset_c73eeb90b9393cac",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_13",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "content_hash": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+        "asset_id": "asset_08d02f11cb52ac9d",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_130",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "content_hash": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+        "asset_id": "asset_116610e31f2f5d22",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_131",
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "content_hash": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+        "asset_id": "asset_a2487de8a1e335f3",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_132",
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "ad_source": "campaign",
+    "cta": "Try the campaign exercise",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "content_hash": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+        "asset_id": "asset_92e01a8abb7320e4",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_133",
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "content_hash": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+        "asset_id": "asset_a2487de8a1e335f3",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_134",
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "content_hash": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+        "asset_id": "asset_92e01a8abb7320e4",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_135",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Open the starter exercise",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "content_hash": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_136",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "content_hash": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+        "asset_id": "asset_10992cfb1827925c",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_137",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "content_hash": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+        "asset_id": "asset_10992cfb1827925c",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_138",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "content_hash": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_139",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "app_acquisition",
+      "facebook_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "content_hash": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_14",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "content_hash": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+        "asset_id": "asset_869e6a69e8571ad6",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_140",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "app_acquisition",
+      "facebook_feed",
+      "linkedin_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "content_hash": "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b",
+        "asset_id": "asset_675195c2cee0da72",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_141",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "content_hash": "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b",
+        "asset_id": "asset_675195c2cee0da72",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_142",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "content_hash": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_143",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "content_hash": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+        "asset_id": "asset_18910fcb79c79eca",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_144",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "See Details",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "content_hash": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+        "asset_id": "asset_18910fcb79c79eca",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_145",
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "content_hash": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+        "asset_id": "asset_ed212e2f50c41f0e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_146",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "content_hash": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+        "asset_id": "asset_08d02f11cb52ac9d",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_147",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "content_hash": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+        "asset_id": "asset_e47e8774b9d1cbda",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_148",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "See Details",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "content_hash": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+        "asset_id": "asset_e47e8774b9d1cbda",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_149",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "content_hash": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+        "asset_id": "asset_662b7620fa7162aa",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_15",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "content_hash": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+        "asset_id": "asset_08d02f11cb52ac9d",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_150",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "content_hash": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+        "asset_id": "asset_662b7620fa7162aa",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_151",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "content_hash": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+        "asset_id": "asset_c98aa2ebd9fec441",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_152",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "content_hash": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+        "asset_id": "asset_c98aa2ebd9fec441",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_153",
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": true,
+    "media_count": 8,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+        "content_hash": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+        "asset_id": "asset_84641d7970479c13",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 1,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+        "content_hash": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+        "asset_id": "asset_0d227245fcc86225",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 2,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "content_hash": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+        "asset_id": "asset_05e4be2f1dbec688",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 3,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+        "content_hash": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+        "asset_id": "asset_f5ee817aff5b5f85",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 4,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+        "content_hash": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+        "asset_id": "asset_9414d653e524076b",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 5,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+        "content_hash": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+        "asset_id": "asset_884ef45ff76ae0fb",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 6,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+        "content_hash": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+        "asset_id": "asset_7999716b2a3f99e5",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 7,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "content_hash": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+        "asset_id": "asset_ed3d55f6e5c9ea46",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_154",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Check trade-in value",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "content_hash": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+        "asset_id": "asset_f0e7995f3fa212d1",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_155",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "content_hash": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+        "asset_id": "asset_f0e7995f3fa212d1",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_156",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "content_hash": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_157",
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "content_hash": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+        "asset_id": "asset_4dca61a27eee7e04",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_158",
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "ad_source": "campaign",
+    "cta": "See Details",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "content_hash": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+        "asset_id": "asset_4dca61a27eee7e04",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_159",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "content_hash": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+        "asset_id": "asset_ec83bda8a98502fa",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_16",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "content_hash": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+        "asset_id": "asset_869e6a69e8571ad6",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_160",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "content_hash": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+        "asset_id": "asset_f8e86ffa7faf2ddc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_161",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "cta": "See Details",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "content_hash": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+        "asset_id": "asset_f8e86ffa7faf2ddc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_162",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Schedule a test post",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "workspace_home_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_163",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "workspace_home_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_164",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "content_hash": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+        "asset_id": "asset_e800580c8f715442",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_165",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "content_hash": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+        "asset_id": "asset_e800580c8f715442",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_166",
+    "campaign_id": "campaign_15",
+    "brand": "Red Bull",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "content_hash": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+        "asset_id": "asset_46610e58607f57a9",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_167",
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "content_hash": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+        "asset_id": "asset_2ac05aa5357c7cbc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_168",
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "content_hash": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+        "asset_id": "asset_fe24acda3831e505",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_169",
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "ad_source": "campaign",
+    "cta": "See Details",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "content_hash": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+        "asset_id": "asset_fe24acda3831e505",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_17",
+    "campaign_id": "campaign_03",
+    "brand": "Dunkin’",
+    "ad_source": "peer",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "content_hash": "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f",
+        "asset_id": "asset_83c6a6d2a9d4afcc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_170",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "content_hash": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+        "asset_id": "asset_c021e5978c8fe618",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_171",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_172",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_173",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "content_hash": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+        "asset_id": "asset_c1a24b1e5c84ac35",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_174",
+    "campaign_id": "campaign_21",
+    "brand": "PUMA",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "content_hash": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+        "asset_id": "asset_c926cfa439764c59",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_175",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "content_hash": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+        "asset_id": "asset_951577ec4a09c808",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_176",
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "content_hash": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+        "asset_id": "asset_951577ec4a09c808",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_177",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "content_hash": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+        "asset_id": "asset_9ca1992e45a04204",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_178",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "content_hash": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+        "asset_id": "asset_9ca1992e45a04204",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_179",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_18",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "content_hash": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+        "asset_id": "asset_e47e8774b9d1cbda",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_180",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_181",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "content_hash": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+        "asset_id": "asset_4b736c58689f025c",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_182",
+    "campaign_id": "campaign_26",
+    "brand": "Bose",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "content_hash": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+        "asset_id": "asset_f0a4bc247d0af219",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_183",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "content_hash": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+        "asset_id": "asset_116610e31f2f5d22",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_184",
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "content_hash": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+        "asset_id": "asset_a2487de8a1e335f3",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_185",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Open the starter exercise",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "content_hash": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_186",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "content_hash": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_187",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "content_hash": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_188",
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "content_hash": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+        "asset_id": "asset_2ac05aa5357c7cbc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_189",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_19",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "content_hash": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+        "asset_id": "asset_e47e8774b9d1cbda",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_190",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_191",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "content_hash": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+        "asset_id": "asset_9ca1992e45a04204",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_192",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "content_hash": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+        "asset_id": "asset_08d02f11cb52ac9d",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_193",
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "content_hash": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+        "asset_id": "asset_08d02f11cb52ac9d",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_194",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "content_hash": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+        "asset_id": "asset_54c9fbf06c627531",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_195",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "content_hash": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+        "asset_id": "asset_54c9fbf06c627531",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_196",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "content_hash": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+        "asset_id": "asset_ec49adf55a0bb8fd",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_197",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "content_hash": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+        "asset_id": "asset_ec49adf55a0bb8fd",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_198",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_199",
+    "campaign_id": "campaign_24",
+    "brand": "Lovable",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "content_hash": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+        "asset_id": "asset_a92f1ba9e1a3db4e",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_20",
+    "campaign_id": "campaign_04",
+    "brand": "Lindt",
+    "ad_source": "peer",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "content_hash": "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279",
+        "asset_id": "asset_a7f489037b04d0d3",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_200",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "content_hash": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+        "asset_id": "asset_091501a2a5173d72",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_201",
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "content_hash": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+        "asset_id": "asset_091501a2a5173d72",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_202",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "content_hash": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_203",
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "content_hash": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+        "asset_id": "asset_5e0c05a82654b7e8",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_204",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "content_hash": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+        "asset_id": "asset_4d89c7306b0ab1fc",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_205",
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "content_hash": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+        "asset_id": "asset_9ca1992e45a04204",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_206",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Open the starter exercise",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "content_hash": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_207",
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "ad_source": "campaign",
+    "cta": "Sign Up",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "content_hash": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+        "asset_id": "asset_10992cfb1827925c",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_208",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "content_hash": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+        "asset_id": "asset_116610e31f2f5d22",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_209",
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "content_hash": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+        "asset_id": "asset_c73eeb90b9393cac",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_21",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "content_hash": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+        "asset_id": "asset_e47e8774b9d1cbda",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_210",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "content_hash": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+        "asset_id": "asset_6ebe1c340744153d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_211",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "content_hash": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+        "asset_id": "asset_662b7620fa7162aa",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_212",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "content_hash": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+        "asset_id": "asset_555558fb98409d13",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_213",
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "content_hash": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+        "asset_id": "asset_18910fcb79c79eca",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_214",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Check trade-in value",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "content_hash": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+        "asset_id": "asset_f0e7995f3fa212d1",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_215",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Check trade-in value",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "content_hash": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+        "asset_id": "asset_dfa18a3ed786bd34",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_216",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_217",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_218",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "content_hash": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+        "asset_id": "asset_5b6f431ec2dc8fee",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_219",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "google_display"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "content_hash": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+        "asset_id": "asset_c1a24b1e5c84ac35",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_22",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "content_hash": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16",
+        "asset_id": "asset_12af1ba85ebe371b",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_220",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "content_hash": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+        "asset_id": "asset_8f8286d80b648766",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_221",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "content_hash": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+        "asset_id": "asset_c021e5978c8fe618",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_23",
+    "campaign_id": "campaign_04",
+    "brand": "Cadbury",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "content_hash": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_24",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "content_hash": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+        "asset_id": "asset_662b7620fa7162aa",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_25",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "content_hash": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+        "asset_id": "asset_6ebe1c340744153d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_26",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "content_hash": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+        "asset_id": "asset_6ebe1c340744153d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_27",
+    "campaign_id": "campaign_05",
+    "brand": "Postman",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "content_hash": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+        "asset_id": "asset_662b7620fa7162aa",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_28",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "content_hash": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+        "asset_id": "asset_c98aa2ebd9fec441",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_29",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "content_hash": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+        "asset_id": "asset_ec49adf55a0bb8fd",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_30",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "content_hash": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+        "asset_id": "asset_ec49adf55a0bb8fd",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_31",
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "content_hash": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+        "asset_id": "asset_c98aa2ebd9fec441",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_32",
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "content_hash": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_33",
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": true,
+    "media_count": 8,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+        "content_hash": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+        "asset_id": "asset_84641d7970479c13",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 1,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+        "content_hash": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+        "asset_id": "asset_0d227245fcc86225",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 2,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "content_hash": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+        "asset_id": "asset_05e4be2f1dbec688",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 3,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+        "content_hash": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+        "asset_id": "asset_f5ee817aff5b5f85",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 4,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+        "content_hash": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+        "asset_id": "asset_9414d653e524076b",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 5,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+        "content_hash": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+        "asset_id": "asset_884ef45ff76ae0fb",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 6,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+        "content_hash": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+        "asset_id": "asset_7999716b2a3f99e5",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 7,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "content_hash": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+        "asset_id": "asset_ed3d55f6e5c9ea46",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_34",
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "content_hash": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+        "asset_id": "asset_05e4be2f1dbec688",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_35",
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "content_hash": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+        "asset_id": "asset_0bb5980ebb8ecd6a",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_36",
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "ad_source": "campaign",
+    "cta": null,
+    "has_media": true,
+    "is_carousel": true,
+    "media_count": 8,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+        "content_hash": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+        "asset_id": "asset_84641d7970479c13",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 1,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+        "content_hash": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+        "asset_id": "asset_0d227245fcc86225",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 2,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "content_hash": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+        "asset_id": "asset_05e4be2f1dbec688",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 3,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+        "content_hash": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+        "asset_id": "asset_f5ee817aff5b5f85",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 4,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+        "content_hash": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+        "asset_id": "asset_9414d653e524076b",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 5,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+        "content_hash": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+        "asset_id": "asset_884ef45ff76ae0fb",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 6,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+        "content_hash": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+        "asset_id": "asset_7999716b2a3f99e5",
+        "media_type": "image",
+        "indexed_in_run": true
+      },
+      {
+        "order_index": 7,
+        "relative_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "content_hash": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+        "asset_id": "asset_ed3d55f6e5c9ea46",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_37",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Check trade-in value",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "content_hash": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+        "asset_id": "asset_f0e7995f3fa212d1",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_38",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "content_hash": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+        "asset_id": "asset_dfa18a3ed786bd34",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_39",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "content_hash": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+        "asset_id": "asset_f0e7995f3fa212d1",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_40",
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "content_hash": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+        "asset_id": "asset_dfa18a3ed786bd34",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_41",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_stories",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "content_hash": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_42",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_stories",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "content_hash": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+        "asset_id": "asset_54c9fbf06c627531",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_43",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "content_hash": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+        "asset_id": "asset_7b7320fd2f14dcc7",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_44",
+    "campaign_id": "campaign_09",
+    "brand": "Google Pixel",
+    "ad_source": "peer",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "content_hash": "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7",
+        "asset_id": "asset_f31d59750c2a81ec",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_45",
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "content_hash": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+        "asset_id": "asset_54c9fbf06c627531",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_46",
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "content_hash": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+        "asset_id": "asset_4dca61a27eee7e04",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_47",
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "content_hash": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+        "asset_id": "asset_6caf158879b1636c",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_48",
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "ad_source": "campaign",
+    "cta": "Download",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "content_hash": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+        "asset_id": "asset_6caf158879b1636c",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_49",
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "content_hash": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+        "asset_id": "asset_4dca61a27eee7e04",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_50",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "content_hash": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+        "asset_id": "asset_ec83bda8a98502fa",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_51",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "content_hash": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_52",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "cta": "Shop now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "content_hash": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+        "asset_id": "asset_ec83bda8a98502fa",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_53",
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "content_hash": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+        "asset_id": "asset_24dcb1dc7c3a13ee",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_54",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "content_hash": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+        "asset_id": "asset_f8e86ffa7faf2ddc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_55",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "cta": "Request a demo",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels",
+      "linkedin_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "content_hash": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+        "asset_id": "asset_a4d3551494c54f0d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_56",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "content_hash": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+        "asset_id": "asset_f8e86ffa7faf2ddc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_57",
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "content_hash": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+        "asset_id": "asset_a4d3551494c54f0d",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_58",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Schedule a test post",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "composer_setup_prompt",
+      "dashboard_before_channel_connection",
+      "onboarding_after_channel_connection",
+      "publishing_checklist",
+      "workspace_home_prompt",
+      "workspace_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_59",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Schedule a test post",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "workspace_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_60",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Schedule a test post",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "workspace_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_61",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Schedule a test post",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "composer_setup_prompt",
+      "dashboard_before_channel_connection",
+      "onboarding_after_channel_connection",
+      "publishing_checklist",
+      "workspace_home_prompt",
+      "workspace_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_62",
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "ad_source": "campaign",
+    "cta": "Schedule a test post",
+    "has_media": false,
+    "is_carousel": false,
+    "media_count": 0,
+    "observed_channels": [
+      "workspace_prompt"
+    ],
+    "assets": []
+  },
+  {
+    "ad_id": "ad_63",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "content_hash": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+        "asset_id": "asset_e800580c8f715442",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_64",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "content_hash": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+        "asset_id": "asset_93190b1a7435793a",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_65",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "content_hash": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+        "asset_id": "asset_93190b1a7435793a",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_66",
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "content_hash": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+        "asset_id": "asset_e800580c8f715442",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_67",
+    "campaign_id": "campaign_15",
+    "brand": "Red Bull",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "facebook_stories",
+      "instagram_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "content_hash": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+        "asset_id": "asset_46610e58607f57a9",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_68",
+    "campaign_id": "campaign_15",
+    "brand": "Red Bull",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "facebook_stories",
+      "instagram_feed",
+      "youtube_in_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "content_hash": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+        "asset_id": "asset_839b3cad17a961f1",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_69",
+    "campaign_id": "campaign_15",
+    "brand": "Red Bull",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "content_hash": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+        "asset_id": "asset_46610e58607f57a9",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_70",
+    "campaign_id": "campaign_15",
+    "brand": "Red Bull",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "content_hash": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+        "asset_id": "asset_839b3cad17a961f1",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_71",
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "content_hash": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+        "asset_id": "asset_2ac05aa5357c7cbc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_72",
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "content_hash": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+        "asset_id": "asset_9c4da10e0beca1b0",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_73",
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "content_hash": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+        "asset_id": "asset_9c4da10e0beca1b0",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_74",
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "ad_source": "campaign",
+    "cta": "Learn more",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "content_hash": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+        "asset_id": "asset_2ac05aa5357c7cbc",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_75",
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "content_hash": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+        "asset_id": "asset_fe24acda3831e505",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_76",
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "ad_source": "campaign",
+    "cta": "Book Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "content_hash": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+        "asset_id": "asset_5f5dc21e8c6925da",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_77",
+    "campaign_id": "campaign_17",
+    "brand": "Ford Pro UK",
+    "ad_source": "peer",
+    "cta": "Book Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "content_hash": "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f",
+        "asset_id": "asset_a2c0f2e9db3a343a",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_78",
+    "campaign_id": "campaign_17",
+    "brand": "Ford Pro UK",
+    "ad_source": "peer",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "content_hash": "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde",
+        "asset_id": "asset_80d3f98ee75ce4d4",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_79",
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "ad_source": "campaign",
+    "cta": "Learn More",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "content_hash": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+        "asset_id": "asset_fe24acda3831e505",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_80",
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "ad_source": "campaign",
+    "cta": "Book Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "content_hash": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+        "asset_id": "asset_5f5dc21e8c6925da",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_81",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "content_hash": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+        "asset_id": "asset_c021e5978c8fe618",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_82",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "content_hash": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+        "asset_id": "asset_8f8286d80b648766",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_83",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "content_hash": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+        "asset_id": "asset_c021e5978c8fe618",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_84",
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "content_hash": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+        "asset_id": "asset_8f8286d80b648766",
+        "media_type": "video",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_85",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "app_acquisition",
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_86",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "app_acquisition",
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "content_hash": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+        "asset_id": "asset_5323eb9286a0ab64",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_87",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "See first-order offer",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_88",
+    "campaign_id": "campaign_19",
+    "brand": "Meesho",
+    "ad_source": "peer",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "content_hash": "f21501e9763fb79e3b19fd88fe0ca703b52cf007172433f9d3d14953a656a36c",
+        "asset_id": "asset_f21501e9763fb79e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_89",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "content_hash": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+        "asset_id": "asset_cc7fbf414be9686e",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_90",
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "content_hash": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+        "asset_id": "asset_5323eb9286a0ab64",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_91",
+    "campaign_id": "campaign_19",
+    "brand": "Meesho",
+    "ad_source": "peer",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/meesho/first-order-offer-953573607005202.jpg",
+        "content_hash": "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4",
+        "asset_id": "asset_2145ea5529d66cbf",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_92",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "content_hash": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+        "asset_id": "asset_c1a24b1e5c84ac35",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_93",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "See available sizes",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "content_hash": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+        "asset_id": "asset_5b6f431ec2dc8fee",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_94",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "content_hash": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+        "asset_id": "asset_c1a24b1e5c84ac35",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_95",
+    "campaign_id": "campaign_20",
+    "brand": "New Balance",
+    "ad_source": "peer",
+    "cta": "Get Directions",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "content_hash": "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5",
+        "asset_id": "asset_713748e3c4891712",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_96",
+    "campaign_id": "campaign_20",
+    "brand": "Nike",
+    "ad_source": "campaign",
+    "cta": "Shop Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "content_hash": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+        "asset_id": "asset_5b6f431ec2dc8fee",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_97",
+    "campaign_id": "campaign_21",
+    "brand": "PUMA",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "content_hash": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+        "asset_id": "asset_c926cfa439764c59",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_98",
+    "campaign_id": "campaign_21",
+    "brand": "PUMA",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "google_display",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "content_hash": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+        "asset_id": "asset_b277ccf313c8c81b",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  },
+  {
+    "ad_id": "ad_99",
+    "campaign_id": "campaign_21",
+    "brand": "PUMA",
+    "ad_source": "campaign",
+    "cta": "Install Now",
+    "has_media": true,
+    "is_carousel": false,
+    "media_count": 1,
+    "observed_channels": [
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "assets": [
+      {
+        "order_index": 0,
+        "relative_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "content_hash": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+        "asset_id": "asset_b277ccf313c8c81b",
+        "media_type": "image",
+        "indexed_in_run": true
+      }
+    ]
+  }
+]

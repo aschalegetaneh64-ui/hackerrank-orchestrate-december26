@@ -1,0 +1,248 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_713748e3c4891712",
+    "content_hash": "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5",
+    "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "linked_paths": [
+      "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+    ],
+    "media_type": "image",
+    "format": "JPEG",
+    "mime_type": "image/jpeg",
+    "file_size_bytes": 27962,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:35:21+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_95"
+    ],
+    "shared_by_multiple_ads": false,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "dimensions": {
+      "value": {
+        "width": 600,
+        "height": 600,
+        "aspect_ratio": 1.0,
+        "aspect_ratio_label": "1:1",
+        "orientation": "square"
+      },
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "Decoded pixel geometry 600x600 (1:1, square).",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "format_and_size": {
+      "value": {
+        "format": "JPEG",
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 27962,
+        "colorspace": "sRGB",
+        "bit_depth": 8,
+        "jpeg_quality_estimate": 61
+      },
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "File format=JPEG, size=27962 bytes, colorspace=sRGB, depth=8-bit.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "luminance_and_contrast": {
+      "value": {
+        "mean_luma_pct": 77.3,
+        "stddev_luma_pct": 18.04
+      },
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "Global pixel mean luminance=77.3%, stddev=18.04%.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "dominant_colors": {
+      "value": [
+        {
+          "hex": "#E8DAC9",
+          "coverage_pct": 58.23
+        },
+        {
+          "hex": "#DCCCBA",
+          "coverage_pct": 21.19
+        },
+        {
+          "hex": "#BCAD9F",
+          "coverage_pct": 9.94
+        },
+        {
+          "hex": "#6C504F",
+          "coverage_pct": 5.93
+        },
+        {
+          "hex": "#B14A44",
+          "coverage_pct": 4.71
+        }
+      ],
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_convert_histogram",
+      "evidence": "Top 5 quantized palette clusters from 64x64 downsample.",
+      "timestamp_ms": null,
+      "confidence": 0.95,
+      "observation_type": "directly_observed"
+    },
+    "embedded_metadata_text": {
+      "value": null,
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "No EXIF/comment text tags present in image container.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "visible_objects": {
+      "value": [],
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform semantic object recognition.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend (GEMINI_API_KEY) or human review; empty list means not_detected, NOT confirmed_absent."
+    },
+    "visible_people": {
+      "value": [],
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform human/face detection.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review; not_detected != confirmed_absent."
+    },
+    "visible_products": {
+      "value": [],
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform product identification.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review; not_detected != confirmed_absent."
+    },
+    "visible_setting": {
+      "value": null,
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not classify scene/setting.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review."
+    }
+  },
+  "interpretations": {
+    "composition_and_layout": {
+      "value": {
+        "orientation": "square",
+        "aspect_ratio_label": "1:1",
+        "contrast_profile": "moderate_contrast",
+        "tone_profile": "bright"
+      },
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "local_pixel_statistics_heuristic",
+      "evidence": "Inferred from orientation=square, mean_luma=77.3%, stddev=18.04%.",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Reflects global luminance/geometry only; semantic layout (text hierarchy, focal subject) requires multimodal vision."
+    },
+    "cropping_or_obscured_concern": {
+      "value": {
+        "concern_flagged": false,
+        "severity": "none_detected_by_pixel_heuristic",
+        "border_edge_activity_pct": 1.12,
+        "interior_edge_activity_pct": 4.55,
+        "border_to_interior_ratio": 0.246,
+        "basis": "Outer 3px border mean gradient=1.12% vs interior=4.55% (ratio=0.25)."
+      },
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_border_activity_heuristic",
+      "evidence": "Outer 3px border mean gradient=1.12% vs interior=4.55% (ratio=0.25).",
+      "timestamp_ms": null,
+      "confidence": 0.45,
+      "observation_type": "inferred",
+      "uncertainty_note": "Pixel-border activity heuristic only; cannot confirm whether text, faces, or logos are clipped without multimodal vision or human review."
+    },
+    "multi_panel_or_carousel_composition": {
+      "value": {
+        "multi_panel_suspected": false,
+        "axis": null,
+        "seam_contrast_ratio": 3.615,
+        "basis": "Center vertical seam ratio=1.01, horizontal seam ratio=3.62 (threshold >= 3.2 with seam delta >= 0.12)."
+      },
+      "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "asset_id": "asset_713748e3c4891712",
+      "inspection_method": "imagemagick_seam_split_heuristic",
+      "evidence": "Center vertical seam ratio=1.01, horizontal seam ratio=3.62 (threshold >= 3.2 with seam delta >= 0.12).",
+      "timestamp_ms": null,
+      "confidence": 0.45,
+      "observation_type": "inferred",
+      "uncertainty_note": "Internal split-panel heuristic based on center-axis seam energy; multi-card carousel membership is tracked separately in ad_relationships."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "asset_id": "asset_713748e3c4891712",
+    "confidence": 0.0,
+    "uncertainty_note": "No OCR engine (tesseract) or multimodal vision key (GEMINI_API_KEY) is active in this runtime. Visible on-screen text was NOT inspected; detection_status='not_detected' must NOT be treated as confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "asset_id": "asset_713748e3c4891712",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual logo and product identification requires a multimodal vision backend or human review; brand metadata in ads.sqlite is not treated as visual proof."
+  },
+  "unresolved_observations": [
+    {
+      "category": "ocr_uninspected_offline",
+      "description": "In-image text wording could not be extracted because neither OCR nor GEMINI_API_KEY is available.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "semantic_vision_uninspected_offline",
+      "description": "Visible objects, people, products, logos, settings, and semantic cropping could not be verified visually.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

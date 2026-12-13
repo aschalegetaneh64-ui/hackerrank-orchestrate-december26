@@ -1,0 +1,674 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_091501a2a5173d72",
+    "content_hash": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "linked_paths": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 3775385,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:35:12+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_118",
+      "ad_120",
+      "ad_200",
+      "ad_201"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 640,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait",
+        "duration_sec": 53.939,
+        "duration_ms": 53939,
+        "frame_rate_fps": 30.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 1618,
+        "bit_rate_bps": 559948,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 3775385
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "asset_id": "asset_091501a2a5173d72",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x640 (9:16), duration=53.939s (53939ms), fps=30.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 44100,
+        "mean_volume_db": -23.6,
+        "max_volume_db": -5.2,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "asset_id": "asset_091501a2a5173d72",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-23.6 dB, max_volume=-5.2 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 4.4
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=4.400s.",
+        "timestamp_ms": 4400,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.467
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.467s.",
+        "timestamp_ms": 5467,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 10.2
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=10.200s.",
+        "timestamp_ms": 10200,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.333
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.333s.",
+        "timestamp_ms": 12333,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.033
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.033s.",
+        "timestamp_ms": 13033,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.4
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.400s.",
+        "timestamp_ms": 13400,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 14.467
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=14.467s.",
+        "timestamp_ms": 14467,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 15.6
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=15.600s.",
+        "timestamp_ms": 15600,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 16.367
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=16.367s.",
+        "timestamp_ms": 16367,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 19.367
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=19.367s.",
+        "timestamp_ms": 19367,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 20.167
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=20.167s.",
+        "timestamp_ms": 20167,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 23.5
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=23.500s.",
+        "timestamp_ms": 23500,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 24.033
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=24.033s.",
+        "timestamp_ms": 24033,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 24.7
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=24.700s.",
+        "timestamp_ms": 24700,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 25.267
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=25.267s.",
+        "timestamp_ms": 25267,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 26.0
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=26.000s.",
+        "timestamp_ms": 26000,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 26.867
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=26.867s.",
+        "timestamp_ms": 26867,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 28.667
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=28.667s.",
+        "timestamp_ms": 28667,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 29.933
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=29.933s.",
+        "timestamp_ms": 29933,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 31.0
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=31.000s.",
+        "timestamp_ms": 31000,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 31.767
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=31.767s.",
+        "timestamp_ms": 31767,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 32.6
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=32.600s.",
+        "timestamp_ms": 32600,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 33.433
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=33.433s.",
+        "timestamp_ms": 33433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 34.967
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=34.967s.",
+        "timestamp_ms": 34967,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 35.867
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=35.867s.",
+        "timestamp_ms": 35867,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 44.22,
+          "stddev_luma_pct": 22.8,
+          "dominant_colors": [
+            {
+              "hex": "#352C2B",
+              "coverage_pct": 25.54
+            },
+            {
+              "hex": "#6D6560",
+              "coverage_pct": 25.0
+            },
+            {
+              "hex": "#6696D3",
+              "coverage_pct": 20.95
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=44.22%, stddev=22.8%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 41.79,
+          "stddev_luma_pct": 22.86,
+          "dominant_colors": [
+            {
+              "hex": "#4C4340",
+              "coverage_pct": 44.41
+            },
+            {
+              "hex": "#6595D4",
+              "coverage_pct": 20.26
+            },
+            {
+              "hex": "#8C736E",
+              "coverage_pct": 16.55
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=41.79%, stddev=22.86%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 44.37,
+          "stddev_luma_pct": 21.82,
+          "dominant_colors": [
+            {
+              "hex": "#3D2D2F",
+              "coverage_pct": 23.88
+            },
+            {
+              "hex": "#8F726D",
+              "coverage_pct": 22.8
+            },
+            {
+              "hex": "#6C625F",
+              "coverage_pct": 22.49
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=44.37%, stddev=21.82%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.2,
+          "mean_luma_pct": 38.99,
+          "stddev_luma_pct": 20.26,
+          "dominant_colors": [
+            {
+              "hex": "#4D4232",
+              "coverage_pct": 34.96
+            },
+            {
+              "hex": "#89766B",
+              "coverage_pct": 25.93
+            },
+            {
+              "hex": "#8C7425",
+              "coverage_pct": 16.77
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.200s (mean_luma=38.99%, stddev=20.26%).",
+        "timestamp_ms": 2200,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.459,
+          "mean_luma_pct": 39.18,
+          "stddev_luma_pct": 20.03,
+          "dominant_colors": [
+            {
+              "hex": "#534731",
+              "coverage_pct": 41.53
+            },
+            {
+              "hex": "#AF924D",
+              "coverage_pct": 16.99
+            },
+            {
+              "hex": "#78847A",
+              "coverage_pct": 16.04
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.459s (mean_luma=39.18%, stddev=20.03%).",
+        "timestamp_ms": 2459,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 4.4,
+          "mean_luma_pct": 44.15,
+          "stddev_luma_pct": 19.17,
+          "dominant_colors": [
+            {
+              "hex": "#B9A396",
+              "coverage_pct": 23.83
+            },
+            {
+              "hex": "#373131",
+              "coverage_pct": 23.54
+            },
+            {
+              "hex": "#655E53",
+              "coverage_pct": 23.07
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "asset_id": "asset_091501a2a5173d72",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 4.400s (mean_luma=44.15%, stddev=19.17%).",
+        "timestamp_ms": 4400,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 25,
+        "cuts_per_10_seconds": 4.63,
+        "has_first_second_transition": false,
+        "pacing_profile": "fast_cut"
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "asset_id": "asset_091501a2a5173d72",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 25 scene transitions across 53.939s (4.63 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "asset_id": "asset_091501a2a5173d72",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-23.6 dB, max=-5.2 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_id": "asset_091501a2a5173d72",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_id": "asset_091501a2a5173d72",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-23.6 dB, max=-5.2 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

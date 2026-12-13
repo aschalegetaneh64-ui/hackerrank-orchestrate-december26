@@ -1,0 +1,408 @@
+{
+  "index_schema_version": "phase3_creative_index_v1",
+  "inspector_version": "phase3_media_inspector_v1",
+  "inspection_mode": "local_media_probe",
+  "generated_at": "2026-12-12T17:40:35+00:00",
+  "capabilities": {
+    "has_identify": true,
+    "has_convert": true,
+    "has_ffprobe": true,
+    "has_ffmpeg": true,
+    "has_tesseract": false,
+    "has_gemini_api_key": false,
+    "gemini_model": "gemini-4-hydrogen"
+  },
+  "is_subset_run": false,
+  "stats": {
+    "total_paths_discovered_on_disk": 88,
+    "total_paths_processed": 88,
+    "unique_content_hashes": 84,
+    "fresh_inspections_executed": 0,
+    "cache_hits_reused": 84,
+    "deduplicated_in_run_reuses": 4,
+    "successful_unique_inspections": 84,
+    "failed_inspections": 0,
+    "images_unique_count": 56,
+    "videos_unique_count": 28,
+    "images_path_count": 60,
+    "videos_path_count": 28
+  },
+  "ad_coverage": {
+    "total_ads": 221,
+    "ads_with_media": 213,
+    "text_only_ads_count": 8,
+    "carousel_ads_count": 6,
+    "total_ad_asset_links": 240,
+    "shared_asset_paths_count": 64
+  },
+  "compliance_summary": {
+    "total_compliance_records": 469,
+    "creative_ad_limit_rows_evaluated": 461,
+    "placement_mismatch_records": 8,
+    "classification_counts": {
+      "human_review_required": 443,
+      "missing_evidence": 106,
+      "placement_or_aspect_ratio_mismatch": 30,
+      "required_text_present": 8,
+      "required_visual_element_present": 5
+    },
+    "records_requiring_review": 443,
+    "authorizes_funding": false
+  },
+  "unresolved_observations_summary": {
+    "audio_transcript_not_inspected": 27,
+    "ocr_uninspected_offline": 56,
+    "semantic_vision_uninspected_offline": 56,
+    "video_frame_ocr_uninspected_offline": 28,
+    "video_semantic_vision_uninspected_offline": 28
+  },
+  "path_to_hash": {
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "media/amul/parbhani-parlour-1705825387657865.jpg": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": "97fc0040e019dde6053f5809e248de1be5fc3563eb7cf8f606527a2af0b54449",
+    "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68",
+    "media/apple/android-trade-in-1059952120380116.jpg": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "media/apple/iphone-trade-in-1446205074020714.jpg": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "media/att/bring-your-phone-still-1448495016928983.jpg": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "media/att/bring-your-phone-video-1001434886017838.mp4": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91",
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16",
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+    "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+    "media/cursor/demo-first-review-1533986461599660.mp4": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "media/draftkings/battle-royale-app-1697032385453118.jpg": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "media/draftkings/football-season-app-1321092556798997.jpg": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+    "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f",
+    "media/flipkart/apparel-first-order-2747340085716616.jpg": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde",
+    "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f",
+    "media/github/automate-release-notes-1123269653856922.mp4": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "media/github/one-patch-every-repo-1029248403561261.mp4": "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b",
+    "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": "c2fac568b18be67d284b1f300305940ec01b44f6c8aca29526007bf164430411",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7",
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "media/jbl/soundgear-sisters-training-1022795287549995.mp4": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279",
+    "media/linkedin/designed-to-work-1117316390974202.jpg": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "media/linkedin/views-without-conversions-1132163459198338.jpg": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4": "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2",
+    "media/meesho/first-order-offer-953573607005202.jpg": "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4",
+    "media/meesho/returning-shopper-offer-1452758810354364.jpg": "f21501e9763fb79e3b19fd88fe0ca703b52cf007172433f9d3d14953a656a36c",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5",
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "media/nike/air-monarch-work-3422506447952881.jpg": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "media/nvidia/ai-factory-build-1713723466935127.jpg": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "media/postman/api-platform-guide-908447204974668.jpg": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "media/puma/app-early-access-1829335934289583.jpg": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "media/puma/app-exclusive-drops-1080446293931056.jpg": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+    "media/red-bull/festive-plans-1-1141689365129194.mp4": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "media/red-bull/festive-plans-2-4732549503647523.mp4": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+    "media/renault/discover-kangoo-28046608111677272.jpg": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "media/renault/kangoo-electric-test-drive-958576530566999.jpg": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "media/square/merchant-payment-setup-1430259711995845.jpg": "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc",
+    "media/square/stored-card-invoice-workflow-1035355455972728.jpg": "0c838cfe50bb1b91dac4d6ae4e04742eea47e40449b3be613cec1e03a90a22b6",
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "media/stripe/get-paid-without-code-956203527035969.mp4": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "media/stripe/share-a-payment-link-1683921193299585.mp4": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "media/target/airpods-max-product-still-1136690552479592.jpg": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2",
+    "media/target/airpods-max-sound-waves-3648227128660176.jpg": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "media/target/apple-holiday-assortment-1332346628909092.jpg": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "media/target/apple-watch-series-12-1413050974101019.jpg": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221"
+  },
+  "hash_to_paths": {
+    "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+    ],
+    "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": [
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ],
+    "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6": [
+      "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+    ],
+    "0c838cfe50bb1b91dac4d6ae4e04742eea47e40449b3be613cec1e03a90a22b6": [
+      "media/square/stored-card-invoice-workflow-1035355455972728.jpg"
+    ],
+    "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg"
+    ],
+    "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+    ],
+    "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367": [
+      "media/cursor/demo-first-review-1533986461599660.mp4"
+    ],
+    "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg"
+    ],
+    "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+    ],
+    "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16": [
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+    ],
+    "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4": [
+      "media/meesho/first-order-offer-953573607005202.jpg"
+    ],
+    "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+    ],
+    "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    ],
+    "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4"
+    ],
+    "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6": [
+      "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+    ],
+    "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2": [
+      "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+    ],
+    "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": [
+      "media/stripe/get-paid-without-code-956203527035969.mp4"
+    ],
+    "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    ],
+    "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807": [
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+    ],
+    "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ],
+    "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ],
+    "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc": [
+      "media/square/merchant-payment-setup-1430259711995845.jpg"
+    ],
+    "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": [
+      "media/github/automate-release-notes-1123269653856922.mp4"
+    ],
+    "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae": [
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ],
+    "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc": [
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ],
+    "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b": [
+      "media/github/one-patch-every-repo-1029248403561261.mp4"
+    ],
+    "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b": [
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ],
+    "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+    ],
+    "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5": [
+      "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+    ],
+    "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg"
+    ],
+    "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990": [
+      "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+    ],
+    "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg"
+    ],
+    "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690": [
+      "media/red-bull/festive-plans-2-4732549503647523.mp4"
+    ],
+    "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f": [
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+    ],
+    "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg"
+    ],
+    "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a": [
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+    ],
+    "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2": [
+      "media/target/airpods-max-product-still-1136690552479592.jpg"
+    ],
+    "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg"
+    ],
+    "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108": [
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+    ],
+    "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ],
+    "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268": [
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+    ],
+    "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1": [
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+    ],
+    "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg"
+    ],
+    "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg"
+    ],
+    "97fc0040e019dde6053f5809e248de1be5fc3563eb7cf8f606527a2af0b54449": [
+      "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg"
+    ],
+    "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec": [
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+    ],
+    "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": [
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+    ],
+    "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5": [
+      "media/target/apple-holiday-assortment-1332346628909092.jpg"
+    ],
+    "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg"
+    ],
+    "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f": [
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+    ],
+    "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3": [
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+    ],
+    "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279": [
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+    ],
+    "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d": [
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+    ],
+    "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+    ],
+    "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef": [
+      "media/puma/app-exclusive-drops-1080446293931056.jpg"
+    ],
+    "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg"
+    ],
+    "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+    ],
+    "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    ],
+    "c2fac568b18be67d284b1f300305940ec01b44f6c8aca29526007bf164430411": [
+      "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+    ],
+    "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f": [
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+    ],
+    "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55": [
+      "media/puma/app-early-access-1829335934289583.jpg"
+    ],
+    "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea": [
+      "media/att/bring-your-phone-still-1448495016928983.jpg"
+    ],
+    "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    ],
+    "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+    ],
+    "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68": [
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg"
+    ],
+    "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291": [
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+    ],
+    "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    ],
+    "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ],
+    "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3": [
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    ],
+    "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221": [
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ],
+    "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+    ],
+    "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6": [
+      "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+    ],
+    "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705": [
+      "media/apple/android-trade-in-1059952120380116.jpg"
+    ],
+    "f21501e9763fb79e3b19fd88fe0ca703b52cf007172433f9d3d14953a656a36c": [
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+    ],
+    "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7": [
+      "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg"
+    ],
+    "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22": [
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg"
+    ],
+    "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b": [
+      "media/renault/discover-kangoo-28046608111677272.jpg"
+    ]
+  },
+  "failed_inspections": []
+}

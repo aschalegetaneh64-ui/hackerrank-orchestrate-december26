@@ -1,0 +1,338 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_0f208dc3891e03ea",
+    "content_hash": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "linked_paths": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 200522,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:28+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_23"
+    ],
+    "shared_by_multiple_ads": false,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 640,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait",
+        "duration_sec": 10.006,
+        "duration_ms": 10006,
+        "frame_rate_fps": 25.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 250,
+        "bit_rate_bps": 160321,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 200522
+      },
+      "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "asset_id": "asset_0f208dc3891e03ea",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x640 (9:16), duration=10.006s (10006ms), fps=25.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -91.0,
+        "max_volume_db": -91.0,
+        "is_effectively_silent": true,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "asset_id": "asset_0f208dc3891e03ea",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-91.0 dB, max_volume=-91.0 dB, effectively_silent=True). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 31.36,
+          "stddev_luma_pct": 11.0,
+          "dominant_colors": [
+            {
+              "hex": "#4B2A83",
+              "coverage_pct": 43.36
+            },
+            {
+              "hex": "#3B1B72",
+              "coverage_pct": 32.52
+            },
+            {
+              "hex": "#432379",
+              "coverage_pct": 16.33
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=31.36%, stddev=11.0%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 32.62,
+          "stddev_luma_pct": 12.64,
+          "dominant_colors": [
+            {
+              "hex": "#4C2B83",
+              "coverage_pct": 35.72
+            },
+            {
+              "hex": "#3B1B72",
+              "coverage_pct": 32.4
+            },
+            {
+              "hex": "#442379",
+              "coverage_pct": 18.33
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=32.62%, stddev=12.64%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 33.58,
+          "stddev_luma_pct": 15.65,
+          "dominant_colors": [
+            {
+              "hex": "#4C2A83",
+              "coverage_pct": 33.84
+            },
+            {
+              "hex": "#3B1B72",
+              "coverage_pct": 31.47
+            },
+            {
+              "hex": "#442379",
+              "coverage_pct": 19.31
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=33.58%, stddev=15.65%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.704,
+          "mean_luma_pct": 36.69,
+          "stddev_luma_pct": 20.52,
+          "dominant_colors": [
+            {
+              "hex": "#523086",
+              "coverage_pct": 34.64
+            },
+            {
+              "hex": "#3B1A72",
+              "coverage_pct": 33.79
+            },
+            {
+              "hex": "#BD9FB7",
+              "coverage_pct": 15.04
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.704s (mean_luma=36.69%, stddev=20.52%).",
+        "timestamp_ms": 2704,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 5.003,
+          "mean_luma_pct": 38.78,
+          "stddev_luma_pct": 23.39,
+          "dominant_colors": [
+            {
+              "hex": "#3B1A72",
+              "coverage_pct": 30.3
+            },
+            {
+              "hex": "#442379",
+              "coverage_pct": 24.22
+            },
+            {
+              "hex": "#543587",
+              "coverage_pct": 23.54
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 5.003s (mean_luma=38.78%, stddev=23.39%).",
+        "timestamp_ms": 5003,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 9.706,
+          "mean_luma_pct": 38.83,
+          "stddev_luma_pct": 23.42,
+          "dominant_colors": [
+            {
+              "hex": "#3B1A72",
+              "coverage_pct": 28.22
+            },
+            {
+              "hex": "#442379",
+              "coverage_pct": 27.27
+            },
+            {
+              "hex": "#543587",
+              "coverage_pct": 22.51
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "asset_id": "asset_0f208dc3891e03ea",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 9.706s (mean_luma=38.83%, stddev=23.42%).",
+        "timestamp_ms": 9706,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 0,
+        "cuts_per_10_seconds": 0.0,
+        "has_first_second_transition": false,
+        "pacing_profile": "steady_or_single_shot"
+      },
+      "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "asset_id": "asset_0f208dc3891e03ea",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 0 scene transitions across 10.006s (0.0 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": true,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "asset_id": "asset_0f208dc3891e03ea",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=True (mean=-91.0 dB, max=-91.0 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "asset_id": "asset_0f208dc3891e03ea",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "asset_id": "asset_0f208dc3891e03ea",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

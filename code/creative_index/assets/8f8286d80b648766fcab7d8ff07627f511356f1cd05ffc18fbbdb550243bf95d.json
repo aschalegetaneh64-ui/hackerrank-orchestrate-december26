@@ -1,0 +1,426 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_8f8286d80b648766",
+    "content_hash": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "linked_paths": [
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 366430,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:33:58+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_220",
+      "ad_82",
+      "ad_84"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 450,
+        "aspect_ratio": 0.8,
+        "aspect_ratio_label": "4:5",
+        "orientation": "portrait",
+        "duration_sec": 15.019,
+        "duration_ms": 15019,
+        "frame_rate_fps": 23.976,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 360,
+        "bit_rate_bps": 195182,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 366430
+      },
+      "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "asset_id": "asset_8f8286d80b648766",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x450 (4:5), duration=15.019s (15019ms), fps=23.976, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -19.2,
+        "max_volume_db": -1.3,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "asset_id": "asset_8f8286d80b648766",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-19.2 dB, max_volume=-1.3 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 1.168
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=1.168s.",
+        "timestamp_ms": 1168,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 2.669
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=2.669s.",
+        "timestamp_ms": 2669,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 4.838
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=4.838s.",
+        "timestamp_ms": 4838,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.299
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.299s.",
+        "timestamp_ms": 7299,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.551
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.551s.",
+        "timestamp_ms": 9551,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 11.386
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=11.386s.",
+        "timestamp_ms": 11386,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 37.79,
+          "stddev_luma_pct": 24.18,
+          "dominant_colors": [
+            {
+              "hex": "#1A1F1F",
+              "coverage_pct": 33.11
+            },
+            {
+              "hex": "#565B51",
+              "coverage_pct": 25.2
+            },
+            {
+              "hex": "#A1AB9F",
+              "coverage_pct": 16.46
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=37.79%, stddev=24.18%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 34.59,
+          "stddev_luma_pct": 23.59,
+          "dominant_colors": [
+            {
+              "hex": "#1A1F20",
+              "coverage_pct": 38.09
+            },
+            {
+              "hex": "#565A4E",
+              "coverage_pct": 24.73
+            },
+            {
+              "hex": "#A0AA9F",
+              "coverage_pct": 15.72
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=34.59%, stddev=23.59%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 34.22,
+          "stddev_luma_pct": 23.22,
+          "dominant_colors": [
+            {
+              "hex": "#1A1F20",
+              "coverage_pct": 37.38
+            },
+            {
+              "hex": "#54584E",
+              "coverage_pct": 23.51
+            },
+            {
+              "hex": "#A6B0A6",
+              "coverage_pct": 19.95
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=34.22%, stddev=23.22%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.334,
+          "mean_luma_pct": 24.98,
+          "stddev_luma_pct": 20.1,
+          "dominant_colors": [
+            {
+              "hex": "#181B20",
+              "coverage_pct": 54.86
+            },
+            {
+              "hex": "#455452",
+              "coverage_pct": 22.02
+            },
+            {
+              "hex": "#949E92",
+              "coverage_pct": 14.36
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.334s (mean_luma=24.98%, stddev=20.1%).",
+        "timestamp_ms": 1334,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.669,
+          "mean_luma_pct": 63.26,
+          "stddev_luma_pct": 19.22,
+          "dominant_colors": [
+            {
+              "hex": "#CBCEC7",
+              "coverage_pct": 29.32
+            },
+            {
+              "hex": "#A9AEA3",
+              "coverage_pct": 25.46
+            },
+            {
+              "hex": "#C1C3B9",
+              "coverage_pct": 18.31
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.669s (mean_luma=63.26%, stddev=19.22%).",
+        "timestamp_ms": 2669,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.753,
+          "mean_luma_pct": 59.44,
+          "stddev_luma_pct": 22.3,
+          "dominant_colors": [
+            {
+              "hex": "#CCCEC8",
+              "coverage_pct": 31.2
+            },
+            {
+              "hex": "#A8ADA1",
+              "coverage_pct": 24.8
+            },
+            {
+              "hex": "#565A44",
+              "coverage_pct": 22.68
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "asset_id": "asset_8f8286d80b648766",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.753s (mean_luma=59.44%, stddev=22.3%).",
+        "timestamp_ms": 3753,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 6,
+        "cuts_per_10_seconds": 3.99,
+        "has_first_second_transition": false,
+        "pacing_profile": "moderate_cut"
+      },
+      "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "asset_id": "asset_8f8286d80b648766",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 6 scene transitions across 15.019s (3.99 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "asset_id": "asset_8f8286d80b648766",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-19.2 dB, max=-1.3 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "asset_id": "asset_8f8286d80b648766",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "asset_id": "asset_8f8286d80b648766",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-19.2 dB, max=-1.3 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

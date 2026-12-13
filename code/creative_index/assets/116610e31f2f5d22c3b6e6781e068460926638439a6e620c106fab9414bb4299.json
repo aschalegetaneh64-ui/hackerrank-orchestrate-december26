@@ -1,0 +1,518 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_116610e31f2f5d22",
+    "content_hash": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "linked_paths": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 776461,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:58+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_127",
+      "ad_130",
+      "ad_183",
+      "ad_208"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 450,
+        "aspect_ratio": 0.8,
+        "aspect_ratio_label": "4:5",
+        "orientation": "portrait",
+        "duration_sec": 15.018,
+        "duration_ms": 15018,
+        "frame_rate_fps": 23.976,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 360,
+        "bit_rate_bps": 413616,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 776461
+      },
+      "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "asset_id": "asset_116610e31f2f5d22",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x450 (4:5), duration=15.018s (15018ms), fps=23.976, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -25.3,
+        "max_volume_db": -11.6,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "asset_id": "asset_116610e31f2f5d22",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-25.3 dB, max_volume=-11.6 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 1.126
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=1.126s.",
+        "timestamp_ms": 1126,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 2.544
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=2.544s.",
+        "timestamp_ms": 2544,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.378
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.378s.",
+        "timestamp_ms": 3378,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.795
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.795s.",
+        "timestamp_ms": 3795,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 4.421
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=4.421s.",
+        "timestamp_ms": 4421,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.005
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.005s.",
+        "timestamp_ms": 5005,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.672
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.672s.",
+        "timestamp_ms": 5672,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 6.006
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=6.006s.",
+        "timestamp_ms": 6006,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.758
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.758s.",
+        "timestamp_ms": 7758,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 8.884
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=8.884s.",
+        "timestamp_ms": 8884,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 8.967
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=8.967s.",
+        "timestamp_ms": 8967,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.301
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.301s.",
+        "timestamp_ms": 9301,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 11.595
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=11.595s.",
+        "timestamp_ms": 11595,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 35.23,
+          "stddev_luma_pct": 26.2,
+          "dominant_colors": [
+            {
+              "hex": "#181B1F",
+              "coverage_pct": 32.71
+            },
+            {
+              "hex": "#BCB6B0",
+              "coverage_pct": 20.61
+            },
+            {
+              "hex": "#5F5B5E",
+              "coverage_pct": 17.77
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=35.23%, stddev=26.2%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 34.8,
+          "stddev_luma_pct": 25.86,
+          "dominant_colors": [
+            {
+              "hex": "#181D21",
+              "coverage_pct": 36.01
+            },
+            {
+              "hex": "#524B4C",
+              "coverage_pct": 24.8
+            },
+            {
+              "hex": "#C1B6AC",
+              "coverage_pct": 18.63
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=34.8%, stddev=25.86%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 39.83,
+          "stddev_luma_pct": 25.52,
+          "dominant_colors": [
+            {
+              "hex": "#353233",
+              "coverage_pct": 42.02
+            },
+            {
+              "hex": "#C1B3A7",
+              "coverage_pct": 20.36
+            },
+            {
+              "hex": "#926D51",
+              "coverage_pct": 15.48
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=39.83%, stddev=25.52%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.272,
+          "mean_luma_pct": 44.1,
+          "stddev_luma_pct": 22.19,
+          "dominant_colors": [
+            {
+              "hex": "#49362C",
+              "coverage_pct": 29.05
+            },
+            {
+              "hex": "#C1AEA6",
+              "coverage_pct": 21.58
+            },
+            {
+              "hex": "#A6877A",
+              "coverage_pct": 20.58
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.272s (mean_luma=44.1%, stddev=22.19%).",
+        "timestamp_ms": 1272,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.609,
+          "mean_luma_pct": 45.04,
+          "stddev_luma_pct": 20.93,
+          "dominant_colors": [
+            {
+              "hex": "#4C372E",
+              "coverage_pct": 25.85
+            },
+            {
+              "hex": "#A4867B",
+              "coverage_pct": 23.0
+            },
+            {
+              "hex": "#C1ACA5",
+              "coverage_pct": 20.41
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.609s (mean_luma=45.04%, stddev=20.93%).",
+        "timestamp_ms": 1609,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.544,
+          "mean_luma_pct": 40.26,
+          "stddev_luma_pct": 28.1,
+          "dominant_colors": [
+            {
+              "hex": "#171C1F",
+              "coverage_pct": 27.03
+            },
+            {
+              "hex": "#545C66",
+              "coverage_pct": 26.76
+            },
+            {
+              "hex": "#C9C4C1",
+              "coverage_pct": 20.85
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "asset_id": "asset_116610e31f2f5d22",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.544s (mean_luma=40.26%, stddev=28.1%).",
+        "timestamp_ms": 2544,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 13,
+        "cuts_per_10_seconds": 8.66,
+        "has_first_second_transition": false,
+        "pacing_profile": "fast_cut"
+      },
+      "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "asset_id": "asset_116610e31f2f5d22",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 13 scene transitions across 15.018s (8.66 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "asset_id": "asset_116610e31f2f5d22",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-25.3 dB, max=-11.6 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "asset_id": "asset_116610e31f2f5d22",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "asset_id": "asset_116610e31f2f5d22",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-25.3 dB, max=-11.6 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

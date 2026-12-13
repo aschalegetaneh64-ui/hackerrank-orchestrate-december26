@@ -1,0 +1,673 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_4b736c58689f025c",
+    "content_hash": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "linked_paths": [
+      "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 2994973,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:35:07+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_117",
+      "ad_121",
+      "ad_181"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 640,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait",
+        "duration_sec": 43.072,
+        "duration_ms": 43072,
+        "frame_rate_fps": 30.0,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 1292,
+        "bit_rate_bps": 556272,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 2994973
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "asset_id": "asset_4b736c58689f025c",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x640 (9:16), duration=43.072s (43072ms), fps=30.0, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 44100,
+        "mean_volume_db": -22.1,
+        "max_volume_db": -3.6,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "asset_id": "asset_4b736c58689f025c",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-22.1 dB, max_volume=-3.6 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 2.433
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=2.433s.",
+        "timestamp_ms": 2433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.033
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.033s.",
+        "timestamp_ms": 3033,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.733
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.733s.",
+        "timestamp_ms": 3733,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 4.367
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=4.367s.",
+        "timestamp_ms": 4367,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.1
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.100s.",
+        "timestamp_ms": 5100,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 5.9
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=5.900s.",
+        "timestamp_ms": 5900,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 6.733
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=6.733s.",
+        "timestamp_ms": 6733,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.433
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.433s.",
+        "timestamp_ms": 7433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.167
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.167s.",
+        "timestamp_ms": 9167,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 9.9
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=9.900s.",
+        "timestamp_ms": 9900,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 10.5
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=10.500s.",
+        "timestamp_ms": 10500,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 11.367
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=11.367s.",
+        "timestamp_ms": 11367,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.433
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.433s.",
+        "timestamp_ms": 12433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.533
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.533s.",
+        "timestamp_ms": 12533,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 12.567
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=12.567s.",
+        "timestamp_ms": 12567,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.033
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.033s.",
+        "timestamp_ms": 13033,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.367
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.367s.",
+        "timestamp_ms": 13367,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.433
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.433s.",
+        "timestamp_ms": 13433,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.533
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.533s.",
+        "timestamp_ms": 13533,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.833
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.833s.",
+        "timestamp_ms": 13833,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 15.167
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=15.167s.",
+        "timestamp_ms": 15167,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 16.067
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=16.067s.",
+        "timestamp_ms": 16067,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 16.667
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=16.667s.",
+        "timestamp_ms": 16667,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 17.3
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=17.300s.",
+        "timestamp_ms": 17300,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 17.833
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=17.833s.",
+        "timestamp_ms": 17833,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 41.2,
+          "stddev_luma_pct": 17.43,
+          "dominant_colors": [
+            {
+              "hex": "#6A6057",
+              "coverage_pct": 33.3
+            },
+            {
+              "hex": "#42372F",
+              "coverage_pct": 25.66
+            },
+            {
+              "hex": "#A6A89D",
+              "coverage_pct": 20.0
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=41.2%, stddev=17.43%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.5,
+          "mean_luma_pct": 39.11,
+          "stddev_luma_pct": 18.14,
+          "dominant_colors": [
+            {
+              "hex": "#6A6056",
+              "coverage_pct": 35.69
+            },
+            {
+              "hex": "#322929",
+              "coverage_pct": 23.51
+            },
+            {
+              "hex": "#A8A79E",
+              "coverage_pct": 16.48
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.500s (mean_luma=39.11%, stddev=18.14%).",
+        "timestamp_ms": 500,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 37.82,
+          "stddev_luma_pct": 23.85,
+          "dominant_colors": [
+            {
+              "hex": "#614F44",
+              "coverage_pct": 24.71
+            },
+            {
+              "hex": "#1B0F0F",
+              "coverage_pct": 24.29
+            },
+            {
+              "hex": "#C9AC90",
+              "coverage_pct": 19.63
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=37.82%, stddev=23.85%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 2.433,
+          "mean_luma_pct": 17.5,
+          "stddev_luma_pct": 19.33,
+          "dominant_colors": [
+            {
+              "hex": "#110D10",
+              "coverage_pct": 57.08
+            },
+            {
+              "hex": "#423C41",
+              "coverage_pct": 16.19
+            },
+            {
+              "hex": "#5D5955",
+              "coverage_pct": 15.36
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 2.433s (mean_luma=17.5%, stddev=19.33%).",
+        "timestamp_ms": 2433,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.033,
+          "mean_luma_pct": 40.68,
+          "stddev_luma_pct": 17.98,
+          "dominant_colors": [
+            {
+              "hex": "#544C44",
+              "coverage_pct": 48.73
+            },
+            {
+              "hex": "#937562",
+              "coverage_pct": 18.41
+            },
+            {
+              "hex": "#C2B299",
+              "coverage_pct": 11.5
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.033s (mean_luma=40.68%, stddev=17.98%).",
+        "timestamp_ms": 3033,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.4,
+          "mean_luma_pct": 44.37,
+          "stddev_luma_pct": 17.47,
+          "dominant_colors": [
+            {
+              "hex": "#534A43",
+              "coverage_pct": 35.11
+            },
+            {
+              "hex": "#8E7664",
+              "coverage_pct": 23.41
+            },
+            {
+              "hex": "#A28B74",
+              "coverage_pct": 16.24
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "asset_id": "asset_4b736c58689f025c",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.400s (mean_luma=44.37%, stddev=17.47%).",
+        "timestamp_ms": 3400,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 25,
+        "cuts_per_10_seconds": 5.8,
+        "has_first_second_transition": false,
+        "pacing_profile": "fast_cut"
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "asset_id": "asset_4b736c58689f025c",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 25 scene transitions across 43.072s (5.8 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "asset_id": "asset_4b736c58689f025c",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-22.1 dB, max=-3.6 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_id": "asset_4b736c58689f025c",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_id": "asset_4b736c58689f025c",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-22.1 dB, max=-3.6 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

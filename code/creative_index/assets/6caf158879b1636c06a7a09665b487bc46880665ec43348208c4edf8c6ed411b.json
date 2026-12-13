@@ -1,0 +1,249 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_6caf158879b1636c",
+    "content_hash": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "linked_paths": [
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ],
+    "media_type": "image",
+    "format": "JPEG",
+    "mime_type": "image/jpeg",
+    "file_size_bytes": 56290,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:35:23+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_47",
+      "ad_48"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "dimensions": {
+      "value": {
+        "width": 600,
+        "height": 600,
+        "aspect_ratio": 1.0,
+        "aspect_ratio_label": "1:1",
+        "orientation": "square"
+      },
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "Decoded pixel geometry 600x600 (1:1, square).",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "format_and_size": {
+      "value": {
+        "format": "JPEG",
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 56290,
+        "colorspace": "sRGB",
+        "bit_depth": 8,
+        "jpeg_quality_estimate": 61
+      },
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "File format=JPEG, size=56290 bytes, colorspace=sRGB, depth=8-bit.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "luminance_and_contrast": {
+      "value": {
+        "mean_luma_pct": 39.14,
+        "stddev_luma_pct": 24.28
+      },
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "Global pixel mean luminance=39.14%, stddev=24.28%.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "dominant_colors": {
+      "value": [
+        {
+          "hex": "#A6A4A1",
+          "coverage_pct": 32.86
+        },
+        {
+          "hex": "#211F1E",
+          "coverage_pct": 24.32
+        },
+        {
+          "hex": "#64605A",
+          "coverage_pct": 16.36
+        },
+        {
+          "hex": "#49443A",
+          "coverage_pct": 14.84
+        },
+        {
+          "hex": "#8C8469",
+          "coverage_pct": 11.62
+        }
+      ],
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_convert_histogram",
+      "evidence": "Top 5 quantized palette clusters from 64x64 downsample.",
+      "timestamp_ms": null,
+      "confidence": 0.95,
+      "observation_type": "directly_observed"
+    },
+    "embedded_metadata_text": {
+      "value": null,
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_identify",
+      "evidence": "No EXIF/comment text tags present in image container.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "visible_objects": {
+      "value": [],
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform semantic object recognition.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend (GEMINI_API_KEY) or human review; empty list means not_detected, NOT confirmed_absent."
+    },
+    "visible_people": {
+      "value": [],
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform human/face detection.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review; not_detected != confirmed_absent."
+    },
+    "visible_products": {
+      "value": [],
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not perform product identification.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review; not_detected != confirmed_absent."
+    },
+    "visible_setting": {
+      "value": null,
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "unavailable_offline",
+      "evidence": "Offline local probe does not classify scene/setting.",
+      "timestamp_ms": null,
+      "confidence": 0.0,
+      "observation_type": "inferred",
+      "uncertainty_note": "Requires multimodal vision backend or human review."
+    }
+  },
+  "interpretations": {
+    "composition_and_layout": {
+      "value": {
+        "orientation": "square",
+        "aspect_ratio_label": "1:1",
+        "contrast_profile": "moderate_contrast",
+        "tone_profile": "midtone"
+      },
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "local_pixel_statistics_heuristic",
+      "evidence": "Inferred from orientation=square, mean_luma=39.14%, stddev=24.28%.",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Reflects global luminance/geometry only; semantic layout (text hierarchy, focal subject) requires multimodal vision."
+    },
+    "cropping_or_obscured_concern": {
+      "value": {
+        "concern_flagged": false,
+        "severity": "none_detected_by_pixel_heuristic",
+        "border_edge_activity_pct": 9.28,
+        "interior_edge_activity_pct": 11.42,
+        "border_to_interior_ratio": 0.813,
+        "basis": "Outer 3px border mean gradient=9.28% vs interior=11.42% (ratio=0.81)."
+      },
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_border_activity_heuristic",
+      "evidence": "Outer 3px border mean gradient=9.28% vs interior=11.42% (ratio=0.81).",
+      "timestamp_ms": null,
+      "confidence": 0.45,
+      "observation_type": "inferred",
+      "uncertainty_note": "Pixel-border activity heuristic only; cannot confirm whether text, faces, or logos are clipped without multimodal vision or human review."
+    },
+    "multi_panel_or_carousel_composition": {
+      "value": {
+        "multi_panel_suspected": false,
+        "axis": null,
+        "seam_contrast_ratio": 2.016,
+        "basis": "Center vertical seam ratio=2.02, horizontal seam ratio=0.37 (threshold >= 3.2 with seam delta >= 0.12)."
+      },
+      "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "asset_id": "asset_6caf158879b1636c",
+      "inspection_method": "imagemagick_seam_split_heuristic",
+      "evidence": "Center vertical seam ratio=2.02, horizontal seam ratio=0.37 (threshold >= 3.2 with seam delta >= 0.12).",
+      "timestamp_ms": null,
+      "confidence": 0.45,
+      "observation_type": "inferred",
+      "uncertainty_note": "Internal split-panel heuristic based on center-axis seam energy; multi-card carousel membership is tracked separately in ad_relationships."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_id": "asset_6caf158879b1636c",
+    "confidence": 0.0,
+    "uncertainty_note": "No OCR engine (tesseract) or multimodal vision key (GEMINI_API_KEY) is active in this runtime. Visible on-screen text was NOT inspected; detection_status='not_detected' must NOT be treated as confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_id": "asset_6caf158879b1636c",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual logo and product identification requires a multimodal vision backend or human review; brand metadata in ads.sqlite is not treated as visual proof."
+  },
+  "unresolved_observations": [
+    {
+      "category": "ocr_uninspected_offline",
+      "description": "In-image text wording could not be extracted because neither OCR nor GEMINI_API_KEY is available.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "semantic_vision_uninspected_offline",
+      "description": "Visible objects, people, products, logos, settings, and semantic cropping could not be verified visually.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}

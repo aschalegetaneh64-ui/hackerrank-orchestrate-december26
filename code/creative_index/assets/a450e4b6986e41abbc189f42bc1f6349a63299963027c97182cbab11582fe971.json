@@ -1,0 +1,441 @@
+{
+  "asset_metadata": {
+    "asset_id": "asset_a450e4b6986e41ab",
+    "content_hash": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "linked_paths": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "media_type": "video",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "mime_type": "video/mp4",
+    "file_size_bytes": 705324,
+    "inspector_version": "phase3_media_inspector_v1",
+    "inspection_mode": "local_media_probe",
+    "inspected_at": "2026-12-12T15:34:36+00:00",
+    "status": "success",
+    "failure_reason": null,
+    "error_details": null,
+    "linked_ad_ids": [
+      "ad_135",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206"
+    ],
+    "shared_by_multiple_ads": true,
+    "byte_identical_path_count": 1
+  },
+  "visual_facts": {
+    "video_stream": {
+      "value": {
+        "width": 360,
+        "height": 640,
+        "aspect_ratio": 0.5625,
+        "aspect_ratio_label": "9:16",
+        "orientation": "portrait",
+        "duration_sec": 27.862,
+        "duration_ms": 27862,
+        "frame_rate_fps": 23.976,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "nb_frames": 668,
+        "bit_rate_bps": 202519,
+        "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "file_size_bytes": 705324
+      },
+      "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "asset_id": "asset_a450e4b6986e41ab",
+      "inspection_method": "ffprobe_stream_metadata",
+      "evidence": "ffprobe video stream: 360x640 (9:16), duration=27.862s (27862ms), fps=23.976, codec=h264.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed"
+    },
+    "audio_stream": {
+      "value": {
+        "present": true,
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate_hz": 48000,
+        "mean_volume_db": -22.5,
+        "max_volume_db": -0.0,
+        "is_effectively_silent": false,
+        "audio_transcript_inspected": false,
+        "audio_transcript": null
+      },
+      "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "asset_id": "asset_a450e4b6986e41ab",
+      "inspection_method": "ffprobe_stream_metadata+ffmpeg_volumedetect",
+      "evidence": "Audio stream present (codec=aac, mean_volume=-22.5 dB, max_volume=-0.0 dB, effectively_silent=False). Speech/audio transcript was NOT inspected.",
+      "timestamp_ms": null,
+      "confidence": 1.0,
+      "observation_type": "directly_observed",
+      "uncertainty_note": "Audio energy/silence is directly measured; spoken dialogue or lyrics are NOT transcribed."
+    },
+    "scene_changes": [
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 3.212
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=3.212s.",
+        "timestamp_ms": 3212,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 7.132
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=7.132s.",
+        "timestamp_ms": 7132,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 10.219
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=10.219s.",
+        "timestamp_ms": 10219,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 13.013
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=13.013s.",
+        "timestamp_ms": 13013,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 16.975
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=16.975s.",
+        "timestamp_ms": 16975,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 21.438
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=21.438s.",
+        "timestamp_ms": 21438,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      },
+      {
+        "value": {
+          "transition_type": "scene_cut",
+          "timestamp_sec": 24.858
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_scene_detection",
+        "evidence": "FFmpeg scene score > 0.25 at pts_time=24.858s.",
+        "timestamp_ms": 24858,
+        "confidence": 0.9,
+        "observation_type": "directly_observed"
+      }
+    ],
+    "representative_frames": [
+      {
+        "value": {
+          "timestamp_sec": 0.0,
+          "mean_luma_pct": 35.08,
+          "stddev_luma_pct": 18.21,
+          "dominant_colors": [
+            {
+              "hex": "#332F23",
+              "coverage_pct": 25.34
+            },
+            {
+              "hex": "#504339",
+              "coverage_pct": 21.39
+            },
+            {
+              "hex": "#AC9EA7",
+              "coverage_pct": 19.21
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.000s (mean_luma=35.08%, stddev=18.21%).",
+        "timestamp_ms": 0,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 0.466,
+          "mean_luma_pct": 35.23,
+          "stddev_luma_pct": 18.22,
+          "dominant_colors": [
+            {
+              "hex": "#332F23",
+              "coverage_pct": 24.66
+            },
+            {
+              "hex": "#685651",
+              "coverage_pct": 20.24
+            },
+            {
+              "hex": "#504339",
+              "coverage_pct": 20.21
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 0.466s (mean_luma=35.23%, stddev=18.22%).",
+        "timestamp_ms": 466,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.0,
+          "mean_luma_pct": 35.22,
+          "stddev_luma_pct": 18.23,
+          "dominant_colors": [
+            {
+              "hex": "#332F23",
+              "coverage_pct": 24.8
+            },
+            {
+              "hex": "#504238",
+              "coverage_pct": 20.29
+            },
+            {
+              "hex": "#AC9EA7",
+              "coverage_pct": 19.41
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.000s (mean_luma=35.22%, stddev=18.23%).",
+        "timestamp_ms": 1000,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 1.502,
+          "mean_luma_pct": 35.4,
+          "stddev_luma_pct": 18.2,
+          "dominant_colors": [
+            {
+              "hex": "#332F24",
+              "coverage_pct": 24.02
+            },
+            {
+              "hex": "#675651",
+              "coverage_pct": 21.46
+            },
+            {
+              "hex": "#504238",
+              "coverage_pct": 19.68
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 1.502s (mean_luma=35.4%, stddev=18.2%).",
+        "timestamp_ms": 1502,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 3.212,
+          "mean_luma_pct": 21.32,
+          "stddev_luma_pct": 19.82,
+          "dominant_colors": [
+            {
+              "hex": "#151310",
+              "coverage_pct": 51.29
+            },
+            {
+              "hex": "#5C4737",
+              "coverage_pct": 26.95
+            },
+            {
+              "hex": "#8B7576",
+              "coverage_pct": 10.57
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 3.212s (mean_luma=21.32%, stddev=19.82%).",
+        "timestamp_ms": 3212,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      },
+      {
+        "value": {
+          "timestamp_sec": 7.132,
+          "mean_luma_pct": 29.08,
+          "stddev_luma_pct": 20.85,
+          "dominant_colors": [
+            {
+              "hex": "#281D16",
+              "coverage_pct": 41.5
+            },
+            {
+              "hex": "#545059",
+              "coverage_pct": 23.49
+            },
+            {
+              "hex": "#B3A4AE",
+              "coverage_pct": 15.82
+            }
+          ],
+          "on_screen_text": [],
+          "visible_elements": [],
+          "visual_summary": null
+        },
+        "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "asset_id": "asset_a450e4b6986e41ab",
+        "inspection_method": "ffmpeg_keyframe_probe+imagemagick_stats",
+        "evidence": "Extracted representative frame at 7.132s (mean_luma=29.08%, stddev=20.85%).",
+        "timestamp_ms": 7132,
+        "confidence": 0.95,
+        "observation_type": "directly_observed",
+        "uncertainty_note": "Frame pixel stats are directly observed; semantic frame description and on-screen text require multimodal vision."
+      }
+    ]
+  },
+  "interpretations": {
+    "pacing_and_transitions": {
+      "value": {
+        "detected_scene_cut_count": 7,
+        "cuts_per_10_seconds": 2.51,
+        "has_first_second_transition": false,
+        "pacing_profile": "moderate_cut"
+      },
+      "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "asset_id": "asset_a450e4b6986e41ab",
+      "inspection_method": "ffmpeg_scene_detection_summary",
+      "evidence": "Detected 7 scene transitions across 27.862s (2.51 cuts/10s).",
+      "timestamp_ms": null,
+      "confidence": 0.8,
+      "observation_type": "inferred",
+      "uncertainty_note": "Scene-change threshold (0.25) detects hard cuts cleanly; gradual dissolves or subtle text overlays may not trigger scene cuts."
+    },
+    "mute_autoplay_readiness": {
+      "value": {
+        "is_effectively_silent_audio_track": false,
+        "audio_required_check_status": "requires_visual_and_ocr_review"
+      },
+      "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "asset_id": "asset_a450e4b6986e41ab",
+      "inspection_method": "ffmpeg_volumedetect_heuristic",
+      "evidence": "Audio track effectively_silent=False (mean=-22.5 dB, max=-0.0 dB).",
+      "timestamp_ms": null,
+      "confidence": 0.75,
+      "observation_type": "inferred",
+      "uncertainty_note": "Silence of audio track is directly measured, but confirming whether on-screen captions communicate the message without sound requires OCR/vision."
+    }
+  },
+  "ocr_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "text_blocks": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_id": "asset_a450e4b6986e41ab",
+    "confidence": 0.0,
+    "uncertainty_note": "Video frame OCR requires a multimodal vision backend (GEMINI_API_KEY) or OCR binary. On-screen text was NOT inspected; not_detected does NOT mean confirmed_absent."
+  },
+  "brand_product_evidence": {
+    "status": "unavailable_offline",
+    "detection_status": "not_detected",
+    "logos_detected": [],
+    "products_detected": [],
+    "visual_elements_detected": [],
+    "inspection_method": "unavailable_offline",
+    "source_asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_id": "asset_a450e4b6986e41ab",
+    "confidence": 0.0,
+    "uncertainty_note": "Visual brand/product/scene recognition across video frames requires a multimodal vision backend or human review."
+  },
+  "unresolved_observations": [
+    {
+      "category": "video_frame_ocr_uninspected_offline",
+      "description": "On-screen video text across frames could not be read without multimodal vision or OCR.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "video_semantic_vision_uninspected_offline",
+      "description": "Visible actors, products, brand logos, and visual compliance cues across keyframes require multimodal vision.",
+      "reason": "offline_local_probe_only",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    },
+    {
+      "category": "audio_transcript_not_inspected",
+      "description": "Video contains non-silent audio (mean=-22.5 dB, max=-0.0 dB), but speech/audio content was not transcribed.",
+      "reason": "audio_transcription_not_performed",
+      "timestamp_ms": null,
+      "requires_multimodal_llm_or_human_review": true
+    }
+  ]
+}
